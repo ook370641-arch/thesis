@@ -1,0 +1,167 @@
+禁令，作为内在的超越
+
+—论布朗肖与马里翁写作中的神圣
+
+摘要：本文旨在探讨布朗肖的“外部”概念与宗教神圣经验的交织与差异，并将这一神圣性与马里翁的现象学神学相互比较。二人都认为神圣性并非一种肯定性的知识对象，而是一种以否定性、悖论、神秘、禁令等为特征的、相较于主体的超越。结合奥托在《论神圣》中的洞见，文章以《旧约》中上帝令人惊惧、不可触及的特质为起点，将神圣经验的本质阐释为一道“观看的禁令”。这道禁令在神与人之间划下了一道由绝对超越性构成的“深渊”，从而根除了人与神彼此完全沟通的可能。二人的共同点在于：从经验出发，关注神圣经验这一“内在之超越的交点”的悖论，并以语言的维度探求这一不可能的经验如何可能。对布朗肖而言，宗教经验尽管触及外部，却因其“希望”而将其降格。而文学的悲剧性事业，正在于将这一否定性极端化、激进化，将外部还原到一个绝对不可触及的中性之外部，即言说那种作为语言内在“匮乏”（lack）的“未知”。由之，布朗肖的写作本身是一种关于禁令之悖论的表达——它朝向一个不可抵达的超越性，并通过这一尝试的必然失败，揭示了那作为禁令而临在的外部。与此相对，马里翁也以不可言说性探求神圣，但他更注重超越对内在的反向渗透与充盈。他以“反意向性”为核心，开启了对于外部性更具鲜明宗教意味的理论阐发，将“禁令”的否定性时刻转化为神圣“启示”（revelation）的积极条件。
+
+关键词：布朗肖；现象学；神圣；文学；超越
+
+作为禁令的神圣
+
+上帝，在《旧约》中，似乎同时以两幅面孔出现，一副面孔下，他订立契约，为亚伯拉罕与他的子孙许下赐福，带领摩西一行人逃脱埃及法老的追捕，而在另一幅面孔之下，上帝却令人恐惧，它不仅仅是绝对的威严与力量的象征，还是超临于万物的存在：在诺亚方舟的故事中，他为世界降下惩罚，毁灭陆地上的万千生灵，叙述以一种肃穆、庄严、甚而冷漠的语气写就，以此来加重上帝形象的神秘感：
+
+All in whose nostrils was the merest breath of life, all that was on dry land, died.All existence on earth was blotted out-man, cattle, creeping things, and birds of the sky; they were blotted out from the earth.（凡鼻孔中有生命气息的，凡在旱地上的，都死了。地上的一切存在尽被除灭——无论人、牲畜、爬物，和天空的飞鸟；它们都从地上被除灭了。）（Berlin.Brettler，2014:23）
+
+在另一个更加直接的—出埃及记的一个桥段中，这种神秘感以观看的禁令出现，其中摩西首次与耶和华直接相遇，摩西出于敬畏，蒙住双眼，上帝的庄严与神圣，此刻以一种绝对超越的权威、力量出现，这等同于：绝对的禁令—禁止凡人的靠近，宛如日光过分炙热，以致灼伤双眼。
+
+Moses hid his face, for he was afraid to look at God.（摩西便蒙上脸，因为他惧怕看上帝。）The LORD said to Moses, "Go down, warn the people not to break through to the LORD to gaze, lest many of them perish." （耶和华对摩西说：“下去告诫百姓，不可闯到耶和华面前观看，免得他们当中许多人灭亡。”）（Berlin.Brettler，2014:147）
+
+上帝的绝对超越性，此刻表现为一种对“观看”的禁令，一种绝对的、禁止人直接接触和把握的界限。因为作为凡俗的人无法承受神圣的重量，观看导致灭亡。超越和否定，有着天然的亲缘性。这种超越性并非是人与神的绝然无涉，而是宛如一道法令驾临于人：禁止凝视！因凝视本身已是僭越，凡俗之人与神圣悖论性地交织于此：交织在这一禁令。这一禁令之所以是悖论性的，在于人总是怀有不可抑制的冲动与神往（fanscination），渴望接近神圣，这有时体现为直接地观看神圣者的渴望，这是把握、控制、操纵的渴望，如果此一渴望从来不曾存在，禁令便失去意义，而一旦这一渴望被全部满足，神就成为一个形象，宗教就沦为偶像崇拜。
+
+于是：神圣，为了避免在这种可观看性中沦为偶像崇拜，并随之降格，作为一种在信徒的位格中发生的神圣经验，一种内在的超越，就必然以禁令的方式呈现自身。这是位于基督教经验之核心的悖论。
+
+Kaufmann将神相对于自然世界的绝对超越性（这意味着：不受任何其他领域限制，换言之，绝对地超越于自然）看作是以色列一神教的核心，而其根本体现，就是神与人直接不可跨越的禁令，这体现在基督教实践中诸多不同于多神宗教的特点：对于神化（apothesis，即人抵达、实现、接近神的境界）的限制与禁止，以及对于英雄、祖先崇拜的弱化:
+
+Inasmuch as the deity is not born out of a primordial womb, and mankind not fashioned either out of divine or primordial stuff, it is impossible, in the biblical view, to become God. There is no bridge between the created universe and God.（既然神并非出自原初的母腹，人类也非由神圣或原初的质料塑造而成，那么在圣经的观点看来，人绝无可能成为神。在被造的宇宙与上帝之间，不存在任何桥梁。）（kaufmann，1988:34）
+
+这一禁令，不仅用于区别一神教与多神教，也成为用于区别正统与异端的标准：Even the mystics of Jewish and Christian tradition who seek to find their identity in God often are careful to acknowledge the abyss that separates them from their divine Source.（即使是那些寻求在上帝中找到自我认同的犹太教与基督教传统中的神秘主义者，也常常会审慎地承认那将他们与其神圣源头分隔开来的深渊。）（Pagels, 1988：34）
+
+此种言说与达及上帝的方式，常被冠以“否定神学”之名：其中上帝的核心本质，恰恰是通过其对一切正面表现形式的系统性拒绝来彰显的。他不仅禁止了凡人的凝视，更是从根本上拒斥了知识、概念、以及光明本身作为通达神圣的路径：后者实际上是将神拉入人的理解范畴之内，神与人的关系并不是理解、认识、共享，而是绝对的区隔。任何试图通过理性（logos）去定义、通过概念去捕捉、通过视觉光明去照亮他的努力，都注定是一种失败的偶像崇拜，因为它试图将无限的超越者强行纳入有限的人类认知框架之内。
+
+这位上帝不住在清晰的理念世界，而是居于一种“神圣的黑暗”（divine darkness）之中—这黑暗并非光明的匮乏，而是对光明本身的超越。因此，通往他的道路不是知识，而是知识的自我弃绝，神圣恰恰通过其自身的隐退和界限的痕迹来完成的。人与神最深刻的连接点，并非发生在某种神秘的合一或智性的洞见之中，而是发生在对那道不可逾越的鸿沟——那分隔创造者与被造物的“深渊”（abyss）——的审慎承认与敬畏之中。
+
+二、禁令—作为内在的超越
+
+如果神，或者说绝对的超越禁止人触碰，那么这是否意味着只有沉默是应当的？如果禁令意味着言说的禁令，就像神秘主义神学与否定神学所坚持的那样，我们是否必须放弃所有言说的冲动与朝向神的向往？
+
+布朗肖曾经如此回答过（尽管这一回答并非直接指向神圣经验的对象，但这里所尝试回答的，仍然是那个逃逸于一切知识把捉的超越性外部是否禁止一切语言之靠近的尝试的问题）：“since translation, although never being satisfying, still keeps an essential part of authenticity insofar as it imitates the movement of challenge that it borrows, and, by denouncing itself as unfaithful guardian, doubles its text with another that supports it and erases it by a kind of permanent half-refutation”（尽管翻译永远无法令人全然满意，但它仍保留着真实性的核心部分 —— 因为它模仿了其所借鉴的 “质疑运动”；此外，通过宣称自身是 “不忠实的守护者”，翻译会为原文构建一份 “镜像式补充文本”：这份补充文本既为原文提供支撑，又通过一种持续性的 “半驳斥”，消解着原文的绝对性）（Hart，2004:33）
+
+布朗肖的这段话暗示了一种悖论式的言说策略：正是在承认“言说之不可能”的前提下，言说才获得了某种接近“真实”的可能性。尽管禁令意味着一切向神的运动的禁止，然而，在布朗肖的理论中，禁令却以某种绝对的方式铭刻于我们之中，谈论一个超越主体的外部，唯一可能的方式是：谈论谈论的不可能性，这意味着改换语言的功能，或者说，语言必然以悖论的方式出现，超越铭刻于我们向超越的自我舍弃的姿势之中，信仰成为一种姿势的描写，文字、语言，不再成为一种表达与表述，时刻锚定和抓取外于意识的意向对象，而是成为自身的姿势，语言游弋在自身的边界，严格地恪守禁令，它痛苦、困乏，因为它试图承付禁令的重量—这一重量，远远超过他的掌控与掌握，他仍然不堪重负，他所能做的是，是让自己所有凝视、扩张的欲望与冲动，坍缩为一个姿势。姿势，代表绝对的被动性与绝对的超越性—一种内在的超越性。
+
+奥托，将这种宗教体验称之为“受造感”：“‘受造感’一语所要表达的，乃是对极端自我鄙薄的暗示，这是当着某个具有超常力量与绝对权能的对象的面所产生的感受。而每一事物皆依赖于这个超绝者的特质，这种特质是无法用言辞来表达的，而只能通过当事人对之作出的感受反应的语调和内涵来加以间接暗示。”（奥托，1995：12）
+
+这一体验由相互交织的两个因素，首先是内在性，因为人的超越被绝对地禁止，体验始终局限于人的视角，视线被局限、固定于世俗的水平线。然而这种极端的内在体验始终源于超越者—上帝，其赋予了体验以神圣的品质，本身却绝对地隐匿。奥托的神秘体验是由二者化合而成，这是一种自我否定与贬抑的体验，奥托如此描述到：“自我贬抑……即把自我、把人格“我”看作某种不完善的、 本质上不真实的东西，甚至看作只是虚无的东西。”（奥托，1995：25）
+
+其中我们所言谈的，既非绝对的主体，亦非绝对的客体，而是自我内部的空虚、无力，这种言语并非表达，而更类似于一种自我舍弃着的姿势，就像庞贝古城灾难之后残留的木乃伊，从中我们难以分辨火山岩浆漫入城市的灾难场景，灾难却以一种间接的方式呈现在那些冻结的姿势之上。
+
+三、布朗肖的外部经验—超越的内在禁令
+
+在一篇关于巴塔耶的书评中，布朗肖暗示：宗教恰恰教导我们，超出自己的内在性：超出我们的日常生活的需要与即时的欲望，作为结果，宗教带来一种持续的不安“this endless unrest gives rise to the thought of ‘an absolute beyond,’an unearthly world, and so the principle of questioning everything meets its limit.”（这种无尽的不安催生了对 “某种超越性绝对者”—— 即一个超验世界 —— 的思考，而 “质疑一切” 的原则也正因此触及了自身的边界。）（Hart，2004:29）
+
+布朗肖的写作，同样交织在这个悖论性的—内在与超越的交点，一面是主体的有限性、其贫乏无力意味着一个无力打破自己内在性之边界的主体，另一面则是一个绝对超越、不可触及的外部性。而二者的交汇意味着：言说不可避免的悖论，如同Critchley所指明的那样：“the il y a – this vertiginous knowledge of finitude – is the secret of Blanchot’s work”（有’（il y a）—— 这种令人眩晕的有限性认知 — 正是布朗肖作品的核心奥秘）（Critchley，1997:76），这里的il y a，即“有”的存在，并非某种确定的存在者，而是存在本身那匿名、中性、无法被主体所把握和否定的持续“喧嚣”。它是一种没有主体也没有客体的纯粹在场，一种剥夺了我们“死亡的可能性”的恐怖经验。这正是“禁令”最原初的形态：我们被禁止逃离这个无尽的“有”，被迫面对一种既非内在也非神圣超越的、纯粹的外部性。
+
+言说在它开始的时候失败了，这种失败体现在：对象的隐没，剩下的只有主体的空虚与无力,Poulet就曾经如此描述布朗肖的写作““consciousness without an object is a thought which forbids itself to think, at least to think explicitly, and which consequently ceaselessly searches and flies from itself in an endless movement, of which Maurice Blanchot many times has given an unforgettable description.（一种没有对象的意识，是一种禁止自身思考的思想——至少是禁止进行明确的思考——其结果，便是在一场无尽的运动中不休止地寻找并逃离自身。莫里斯·布朗肖曾多次对这一运动做出过令人难忘的描述。）（Poulet，1966:233）
+
+在《文学与死亡的权利》中，二者—内在性与超越性交织在语言—更确切地说，文学语言中。如果借用神学的语言，这一否定是双重的：所有的语言都无法触及超越的上帝，因此语言，构成了对超越的否定，而反过来，超越因其超越性，构成了对内在的否定，借用黑格尔式的语言，布朗肖对这个由否定性、悖论造就的空间做出了描述：“Language derives its value and its pride from the fact that it is the achievement of this negation;but in the beginning,what was lost?The torment of language is what is what it lacks because of the necessity that it be the lack of precisely this.It cannot even name it. ”（语言是这种否定的成就，并从中获得其价值与自尊；但在开端，失去了什么？语言之痛在于其匮乏，此乃一种必然：语言必须是“此物”本身的匮乏。它甚至不能为之命名。）（Blanchot，1995：327）
+
+尽管在这篇文章里，这一否定以一种鲜明的黑格尔式色彩写就，但是使得布朗肖将黑格尔式的、通向绝对精神的内在性的辩证法反转为一种关于外部的文学体验的，恰恰源于宗教的神圣经验，也正是因此，在进行这一段关于语言的、颠倒了的黑格尔式的描述之后，布朗肖补充道：
+
+“Whoever sees God dies.”（Blanchot，1995：327）
+
+处在《文学与死亡的权利》中心的一组对立，尽管布朗肖使用了繁复与不同的表达—一组是存在者(beings êtres)、生存者(existants）、现存者。夜晚、深渊、现实性、这个。另一组则是存在(being l’être）, 此在、理念、白天、意义—都可以被看做这个悖论的再现，前者预示着超越，以一种否定性的笔触勾勒，而后者表现着内在，以一种肯定性的方式勾勒。二者交织在文学中。
+
+文学、文学语言，处在二者相互沟通的节点：“Ambiguity – the truth of literature – consists in the experience being suspended between day and night”（模糊性 —— 文学的真谛 —— 存在于那种悬停于白昼与黑夜之间的体验之中）。（Critchley，1997:74）
+
+四、马里翁的神学经验：禁令的颠倒
+
+布朗肖这个交叉节点，颇类似于Marion在描述神秘神学时所说的“无知之知”：““is it no longer a matter of saying (or denying)  something about something, it is also no longer a matter of saying or unsaying,  but of referring to Him who is no longer touched by nomination.”（这不再是去言说（或否定）关于某物的某事，这同样不再是去说或去“非说”，而是去指称那位再也无法为“命名”所触及的他。）（Marion，1999:28）
+
+二人对于外部性的诸多特征具有高度的相似性：外部性的绝对超越性、范畴概念以及主体本身的无力，然而不同于布朗肖近乎严守于内在性，并最终抵达一种激进否定性的方式，在马里翁处，发生着一个轻微的视角的位移，神圣作为一种外部性，其体现不仅仅在于单纯的不可捉摸性，它恰恰通过主体的无力与被动性体现自身，这种神显以一种悖论的方式出现。
+
+在《无存在者的上帝》（God Without Being）中，马里翁通过区分“偶像”（idol）与“圣像”（icon）来阐明这一点。“偶像”的凝视模型是传统形而上学和主体哲学的完美体现：主体将自身的概念投射出去，创造出一个符合自己意向和理解能力的神，这个神是可见的、可知的，是主体目光的终点。而“圣像”则完全相反，它打破了主体的意向性。马里翁试图以此提出另一种言说神圣的方式，其中超越性带来的不是意向性的不可能性，并最终导致意向性的自身否定，而是意向性的倒转。神圣的不可能性带来的不仅仅是绝对的禁令，同时也是言说作为不可见之物神圣的永恒召唤：“The icon summons the gaze to surpass itself by never freezing on a visible, since the visible only presents itself here in view of the invisible.”（圣像召唤凝视超越其自身，其方式是从不在一个可见之物上凝固不动，因为在这里，可见之物只是为了那不可见者而呈现自身。）（Marion，2012:18）
+
+正是此处，马里翁做出了一个相对于布朗肖的海德格尔式的僭越，或者说倒转，对于布朗肖而言，文学语言预示着一种自我否定，尽管神圣不可被言说，但是悖论在于：唯有在于言说的自身否定中，言说才能体会超越性的不可被触及，而对于马里翁，这意味着言说始终需要超越自身的可见之物，禁令被一种持续却不可能的跳跃的取代，神圣不仅仅是一种空乏、被动，它同样以一种持续性的引力牵引着内在，牵引着主体向其发出凝视：“the icon opens in a face that gazes at our gazes in order to summon them to its depth.”（Marion，2012:19）
+
+这种牵引与召唤提供了一种超越否定性的另一种模式，超越性以一种方式“渗透”入内在，当我试图去看一个对象时，我反而被一个“迎面而来”的目光所捕捉。我意图“看”的主体性行为，被转化为一种“被看”的经验。我的意向性被一个“反向意向性”（counter-intentionality）所打断和重构。这便是从“禁令”到“饱和”的颠倒：主体的无能不再源于对象的缺席，而是源于对象的过度在场。
+
+五：两种超越：中性世界或是神圣启示
+
+在这位更加鲜明、大胆的现象学神学家的论述中，共享着与布朗肖相似的命题：对于语言功能的重新思考、凝视、主体的无力与被动、外部性、命名，等等。其中，悖论以同样的方式表现着：就言说所要实现的目的而言，言说的失败，位于言说核心的虚无与无能，恰恰是言说本身的荣耀、权利与目的，甚至说—希望：
+
+“Negation is tied to language.When I first begin,I do not speak in order to say something;rather,a nothing demands to speak,nothing speaks,nothing finds its being in speech,and the being of speech is nothing.……to say nothing,to speak in order to say nothing.”(否定系于语言。在开端，我说话并非为了言说某物；而是一个虚无要求言说，虚无在言说，虚无在言语中找到其存在，而言语的存在就是虚无。……言说虚无，说话，为了言说虚无。)（Blanchot，1995：324）
+
+然而，布朗肖尽管在多处表达了对宗教经验的同情，并且高度评价过神秘主义大师艾克哈特的作品以及观念，但传统基督教的神圣观念—无论是其具体措辞、内容都在表面上销声匿迹。尽管如此，将布朗肖与上述神圣体验加以类比、辨别，甚至等同，绝非一种主观臆断，根据Kevin Hart的观点，blanchot虽然并不在其著作中鲜明的提及神，但是他涉及的，实际上是神圣经验的再定位：“To deny God is not thereby to eliminate transcendence; it is to see how that question is transformed and where it takes up its new abodes.”（否定上帝，并不因此就消解了超越性；恰恰相反，这种否定让我们看到：“超越性” 的问题如何发生转变，以及它在何处寻得了新的栖居之所）（Hart，2004:5）
+
+Hart进一步认为，这一进路实际代表着二十世纪法国学界对于宗教之神圣体验的共同兴趣：“Like others before him, Blanchot wishes to retain the sacred and to leave religion. He refigures what ‘sacred’means in dialogue with Heidegger and Bataille, and his position might be suggested by coining the expression ‘the sacred without the sacred.’”（Hart，2004:7）
+
+而在布朗肖的写作中，神圣的元素以一种外部性的面孔出现，并且随之扩展为一系列主题-绝对的外部性（超越）、主体的无力（相对于超越的空虚、脆弱）以及一种非指示性的言语（祈祷），并且，因为关于宗教任何信念、仪式的部分都得到清除，由此，这种神秘元素甚至被放大了，在旧约中，那个超越的上帝仍然会与人订立契约、甚至被强化，作为明确对象、特定社会仪式与组织的宗教消失了，而神圣的体验得到保留，这种体验恰恰就是一种更为激进的被动性的体验，是一个不断被超越入侵、破碎，一个无权命名、或是凝视超越，而只能任由其分割、搅动、入侵、破坏自己的体验—一个，被损坏的姿势。	
+
+为此，巴塔耶同样提供了证词“Bataille observes that he and Blanchot represent la nouvelle théologie mystique, which he glosses as an encounter with the unknown.”（巴塔耶评论道，他与布朗肖代表了“新的神秘神学”（la nouvelle théologie mystique），他将其阐释为一种与未知的相遇。）（Hart，2004:9）
+
+尽管如此，在两位思想家之间依据神圣体验就嫁接联系仍然是过分仓促的举动，跨越主题上的相似的是二者共同的思考背景，布朗肖认真地对待了上帝之死的问题，这意味着不再接受一种未经批判的宗教的信念式的前设（presupposition）。出现在布朗肖理论中的神圣是一种后上帝之死、在基督教会失去绝对权威之后的神圣体验，因此它表现为一种否定的形态，其中并没有任何肯定性的信念、救赎与希望：“Blanchot does not hesitate to respond to this “nowhere without no” as the form of the sacred that is given to us today.”（布朗肖毫不犹豫地将这种 “无中无处”（或 “非存在之无”）解读为我们当今所能触及的神圣性形态。）（Hart，2004:20）
+
+这同样也是马里翁的出发点，尼采的上帝之死同样摧毁了一个许诺于我们任何现成希望的上帝，但这个上帝恰恰对应着偶像的上帝、形而上学的上帝：“the ‘death of God’ as ‘moral God’ leaves intact,even more opens and provokes, the coming of the ‘new gods.’”（作为“道德上帝”的“上帝之死”丝毫无损于，甚至更加敞开和激发了“新神”的到来。）（Marion，2012:31）
+
+至此，我们可以看到二人路径的根本分歧。布朗肖对神圣经验的描绘，可以被看做是对其否定性的激进、绝对化。 相较于救赎、希望、光明以及进入了仪式仪轨的神圣经验，他代之以更极端的否定性与悖论性的描述，唤起的是一种彻底超越主体与语言的、非人性的实在感：“it is the presence of things before the world exists,their perseverance after the world has disappeared,the stubbornness of what remains when everything vanishes and the dumbfoundedness of what appears when nothing exists.……It is not the night,it is the obsession of the night;it is not the night but the consciousness of the night,which lies awake watching for a chance to surprise itself and because of that is constantly being dissipated”(是世界存在前事物的在场，是世界消失后事物的坚守，是在万物消逝后残余下来的东西的倔强，是在什么也不存在的时候出现的东西的哑然。……它不是夜晚，而是对夜晚的执念；它不是夜晚，而是夜晚的意识，这意识保持清醒，守候着一个使自身惊异的契机，并因此而不断消散。)（Blanchot，1999:328）
+
+这继承着一条从梅洛庞蒂开始的现象学线索，它试图归还给世界其应有的在场，世界呈现为一种非人性的外在，一种惰性、一种不可触及性：“we must – precisely in order to see the world and to grasp it as a paradox – rupture our familiarity with it, and this rupture can teach us nothing except the unmotivated springing forth of the world. The most important lesson of the reduction is the impossibility of a complete reduction”（我们必须——恰恰是为了看见世界并将其把握为一个悖论——断裂我们与它的熟识，而这种断裂除了世界那无所凭依的涌现之外，什么也无法教给我们。还原最重要的教益便在于，一次彻底的还原是不可能的。）（Merleau-Ponty，2012：77）
+
+究其根源，尽管宗教的神圣经验也才试图抵达这一超越性，但是对于布朗肖而言，外部始终保持为无法触碰的、中性的外部，换言之，所有的外部都失去了任何神圣的名称，它们以截然不同的喻体出现：night、“below existence”、“death as the impossibility of dying”、“radiant passivity of mineral substances”等等。Critchley暗示这不同的两条线索，虽然在这里他与之对比的是列维纳斯而并非马里翁，他认为，布朗肖所提及的外部是一个被去神化的超越：“not the transcendence of the Good beyond Being or the trace of God, but is the neutral alterity of the il y a, the primal scene of emptiness, absence and disaster, what I am tempted to call,rather awkwardly, atheist transcendence”（不是 “善” 超越 “存在” 的超越性，也不是上帝的踪迹，而是 “有”（il y a）所具有的中性他异性 —— 这是一个关乎虚无、缺席与灾难的原初场景。对此，我忍不住想（尽管说法有些笨拙）将其称为 “无神论的超越性”）（Critchley，1997:97）
+
+这种无神化的改造，代表着更加彻底的外部性，其中涉及布朗肖谈及的中性的外部，是如何在旧约中降格为另一个伦理的外部性的，这或许可以被看做与海德格尔相似的堕落叙事：“the institution of a covenant based upon the written Law and the establishment of a people of the Book, is, for Blanchot, the substitution of a limited exteriority for the unlimited exteriority of writing.”（对布朗肖而言，那种基于成文律法而订立的盟约，以及“圣书之民”的确立，乃是以一种有限的外部性，取代了书写本身那无限的外部性）（Critchley，1997:547）
+
+就宗教神秘主义的外部体验而言，虽然外部预示着一种主体的超越性,但就其仍然保留着神圣的名称而言，这种外部经验仍然隐含着希望，因此是一种不彻底的外部经验：“yet since this God cannot put Himself into question, the mystic entertains the hope of returning to that infinite being.”（但既然这位上帝无法对自身提出质疑，神秘主义者便怀抱着回归那无限存在的希望）（Hart，2004:30）
+
+当然，如果圣经不仅仅保留着神圣经验，同时也构成了对神圣经验的限制，这样的叙事似乎排除了布朗肖重复神学见解的嫌疑。然而更为重要的是，在两种不同的外部之间，是什么构成了核心的差异？在布朗肖的理论中，外部性不仅仅是一种凌驾于我们的权力，不仅仅是一种纯粹创造、掌管一切、降下圣言的存在，作为“unlimited exteriority of writing”，它已经被赋予了不同的形象（或者说，某种反-形象）。
+
+这实际上涉及一个超越传统神学叙事与神圣经验的问题：我们能否不局限在力量、权力、光明的语言中，理解外部，就像路德十字架神学中所暗示的那样：基督并不将自己表现为绝对的力量、权威、创造者凌驾于世，相反，他以脆弱、受难的形象出现，他以钉在十字架上的基督的形象出现。
+
+面对这样一个外部，文学不再可以被混同于神学，他在祈祷、暗示、哭泣的同时，可以成为保存的力量。这是解释布朗肖所必定面对的悖论：这个外部是否就是神圣？它不是神圣，或者，因为它丧失了所有神圣的特性，才可以保持为神圣，如hart所说的：“the sacred without sacred.”
+
+姿势，不再仅仅是一个祈祷与仰望的姿势，面对这个失去一切意义、不可被沟通的外部，姿势仅仅是揭示主体的贫乏与无能，这种无能不仅是我们面对神圣的自我否定（在奥托的意义上），它同样可以成为一种保护的力量：
+
+“它是接受和倾听的能力，而不是破译和分析的能力，它既不能通过展开来超越，也不能通过揭露来回归。（严格来讲）它并不理解，而是照管（attend）。一种奇妙的纯真。”“literature is attempting to become the revelation of what revelation destroys.This is a tragic endeavor.”（文学正试图成为那被（神圣）启示所摧毁之物的启示。这是一项悲剧性的事业。）（布朗肖，2016:43）
+
+结语：超越性的两种可能
+
+在这一点上，马里翁和布朗肖实际上是一体两面，他们的思考交织在同一个悖论上：即一种不可能的经验，一个内在与超越的交点——一种广义上的“神圣”体验。他们都从“禁令”出发，即从主体意向性的失败和语言的无能出发。
+
+就马里翁而言，这种形而上学神的不可能性，以及对于超越性的彻底思考，并不仅仅摧毁了旧神，同时也打开了神圣的更加激进的维度，在肯定与否定的维度之上，是神的无限的启示（revealation）,这一思路在Marion关于否定神学的演讲中得到了清晰的展示：在否定神学的陈述中，关于上帝的言说并不在一种绝对的否定面前望而却步，而是被激发，并随之超越肯定与否定的区分：“[the cause] which is above every negation as well as every position.”（那超越了一切否定以及一切肯定的[原因]）（Marion，1999:24）抵达作为无限之上帝，就如同在《God without being》中，凝视的不可能性带来的是意向性的反转，作为无限自身昭示在这种对于意向性的无限召唤中。
+
+对可见之物的现成性的神性与救赎的否定，实际上为真正神清空了空间，因而否定神学抵达的，是一种苏格拉底式的有学识的无知，并且在这种上升路径中，否定的方式最终得到了克服，抵达了作为无限与超越的上帝。
+
+然而，对于这同一个“失败”，他们给出了截然不同的阐释，并走向了两个不同的方向：	布朗肖选择了将否定性贯彻到底。 “禁令”所揭示的，是一个绝对中性、非人、无意义的外部。文学的悲剧性事业，就在于忠实于这种匮乏的经验，守护那个“被启示所摧毁之物”。这是一种“无神圣的神圣”，一种“无神论的超越”。它不提供希望，只呈现姿势的断裂与贫瘠。它最终朝向的是世界—一个在我们熟识的世界崩溃之后所显露的、沉默而陌生的世界。
+
+马里翁则在否定性之中完成了一次现象学的“跳跃”。 “禁令”的失败，被他诠释为一种“给予”的开始。主体的无能，恰恰证明了现象的“饱和”与“过度”。“反意向性”并非通向虚无，而是通向一个无限召唤着我们的目光。这个外部最终被命名为神圣，它以“爱”与“启示”的方式，将自身给予那为它空出了位置的主体。
+
+最终，世界与神圣，刻画着二人对外在性之思的核心差异。布朗肖用否定性思考超越性，马里翁则从否定性向超越性跳跃，世界与神圣，刻画着二人不同的外在性之思的核心词汇。
+
+布朗肖试图在一个“上帝已死”的世界里，通过文学，去面对那中性的、令人不安的沉默；而马里翁则试图告诉我们，恰恰是在“形而上学之上帝”死后，一种更纯粹、更具现象性的神圣经验才成为可能。他们共同守护了“超越”在当代思想中的位置，但一个将其引向无尽的漂泊，另一个则将其引向恩典的降临。
+
+参考文献
+
+中文部分
+
+奥托, R. (1995). 《论“神圣”》. 成穷、周邦宪译. 成都: 四川人民出版社.
+
+布朗肖, M. (2016). 《无尽的谈话》. 尉光吉译. 南京: 南京大学出版社.
+
+英文部分
+
+Blanchot, M. (1995). "Literature and the Right to Death." In The Work of Fire, translated by C. Mandell, 300-344. Stanford: Stanford University Press.
+
+Critchley, S. (1997). Very Little . . . Almost Nothing: Death, Philosophy and Literature. London: Routledge.
+
+Hart, K. (2004). The Dark Gaze: Blanchot and the Sacred. Chicago: The University of Chicago Press.
+
+Kaufmann, Y. (1960). The Religion of Israel: From Its Beginnings to the Babylonian Exile. Translated by M. Greenberg. Chicago: University of Chicago Press.
+
+Marion, J-L. (1999). "In the Name: How to Avoid Speaking of 'Negative Theology'." In God, the Gift, and Postmodernism, edited by J. D. Caputo and M. J. Scanlon. Bloomington: Indiana University Press.
+
+Marion, J-L. (2012). God Without Being: Hors-Texte. Translated by T. A. Carlson. 2nd ed. Chicago: The University of Chicago Press.
+
+Merleau-Ponty, M. (2012). Phenomenology of Perception. Translated by D. A. Landes. London: Routledge.
+
+Pagels, E. (1988). Adam, Eve, and the Serpent. New York: Random House.
+
+Poulet, G. (1966). The Metamorphoses of the Circle. Translated by C. Dawson and E. Coleman. Baltimore: Johns Hopkins Press.
+
+The Jewish Study Bible. (2014). Edited by A. Berlin and M. Z. Brettler. 2nd ed. New York: Oxford University Press.
+
+姓名：余浩洋
+
+单位：南京大学
+
+专业：哲学
+
+邮箱：864689347@qq.com
