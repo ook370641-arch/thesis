@@ -1,0 +1,23 @@
+{
+  "files": 72,
+  "docx": 34,
+  "pdf": 38,
+  "valid_pdf": 33,
+  "invalid_pdf": 5,
+  "docx_full_text_characters": 431226,
+  "docx_comments": 0,
+  "pdf_review_annotations": 1696,
+  "pdf_written_notes": 516,
+  "markup_with_recovered_source_text": "1691/1691",
+  "raw_review_types": {
+    "FileAttachment": 1,
+    "Highlight": 1691,
+    "Text": 3,
+    "Ink": 1
+  },
+  "independent_pypdf_mismatches": 0,
+  "popup_only_notes": 0,
+  "markdown_bytes": 441011,
+  "json_bytes": 979083,
+  "sample_clean_text": "modern conception"
+}
