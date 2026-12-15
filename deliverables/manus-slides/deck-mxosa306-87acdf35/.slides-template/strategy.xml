@@ -1,0 +1,35 @@
+<slide id="strategy">
+  <background color="bg-dark"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="on-dark" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted-on-dark" align="center" wrap="false">Insight&#8195;&#8195;Audience&#8195;&#8195;<strong color="accent-on-dark">Channels</strong>&#8195;&#8195;Timeline&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted-on-dark" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="title" color="on-dark" line-height="1.1" autofit="shrink">One job and one KPI each</text>
+  <text id="strategy-intro" x="720" y="96" width="496" height="96" font="small" color="muted-on-dark" line-height="1.3">At the June 10 review, move budget to the stage that beats its target.</text>
+  <shape id="rule-1" type="line" x="64" y="216" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-1" x="64" y="232" width="300" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">SPARK</text>
+  <text id="channels-1" x="64" y="284" width="300" height="26" font="small" color="muted-on-dark" wrap="false">Creators, social, film</text>
+  <text id="desc-1" x="384" y="232" width="520" height="65" font="small" color="on-dark" line-height="1.3">Thirty local creators post a route every Tuesday; a 60-second film sets the tone</text>
+  <text id="kpi-1" x="944" y="232" width="272" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">4.2M</text>
+  <text id="kpi-label-1" x="944" y="284" width="272" height="26" font="small" color="muted-on-dark" wrap="false">video views</text>
+  <shape id="rule-2" type="line" x="64" y="322" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-2" x="64" y="338" width="300" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">GATHER</text>
+  <text id="channels-2" x="64" y="390" width="300" height="26" font="small" color="muted-on-dark" wrap="false">Pop-ups, city events</text>
+  <text id="desc-2" x="384" y="338" width="520" height="65" font="small" color="on-dark" line-height="1.3">Six riverside and rooftop pop-ups on Thursdays turn views into try-ons and sign-ups</text>
+  <text id="kpi-2" x="944" y="338" width="272" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">18K</text>
+  <text id="kpi-label-2" x="944" y="390" width="272" height="26" font="small" color="muted-on-dark" wrap="false">event sign-ups</text>
+  <shape id="rule-3" type="line" x="64" y="428" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-3" x="64" y="444" width="300" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">CLOSE</text>
+  <text id="channels-3" x="64" y="496" width="300" height="26" font="small" color="muted-on-dark" wrap="false">Retail media</text>
+  <text id="desc-3" x="384" y="444" width="520" height="65" font="small" color="on-dark" line-height="1.3">Ads on partner store sites retarget engaged viewers with the after-six capsule range</text>
+  <text id="kpi-3" x="944" y="444" width="272" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">3.1%</text>
+  <text id="kpi-label-3" x="944" y="496" width="272" height="26" font="small" color="muted-on-dark" wrap="false">conversion rate</text>
+  <shape id="rule-4" type="line" x="64" y="534" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-4" x="64" y="550" width="300" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">REMIND</text>
+  <text id="channels-4" x="64" y="602" width="300" height="26" font="small" color="muted-on-dark" wrap="false">OOH, transit</text>
+  <text id="desc-4" x="384" y="550" width="520" height="65" font="small" color="on-dark" line-height="1.3">Station posters go up near offices at five, before evening plans are made</text>
+  <text id="kpi-4" x="944" y="550" width="272" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">+8 pts</text>
+  <text id="kpi-label-4" x="944" y="602" width="272" height="26" font="small" color="muted-on-dark" wrap="false">aided awareness</text>
+  <shape id="rule-5" type="line" x="64" y="640" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">07</text>
+</slide>

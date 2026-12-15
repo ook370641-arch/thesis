@@ -1,0 +1,17 @@
+<slide id="cover">
+  <background type="image" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/cover-v22-wine-d.jpg" fit="cover">
+    <overlay direction="0">
+      <stop offset="0%" color="cover-field"/>
+      <stop offset="44%" color="cover-field"/>
+      <stop offset="62%" color="#57172100"/>
+    </overlay>
+  </background>
+  <text id="cover-label-left" x="64" y="36" width="400" height="20" font="cover-label" color="cover-ink" wrap="false"><strong>FERNWAY CAMPAIGN PLAN</strong></text>
+  <shape id="cover-label-plate" type="rect" x="1104" y="28" width="124" height="36" fill="#531F27EB"/>
+  <text id="cover-label-right" x="1056" y="36" width="160" height="20" font="cover-label" color="cover-ink" align="right" wrap="false"><strong>SUMMER 2026</strong></text>
+  <text id="cover-title" x="64" y="188.72" width="1152" height="423.28" font="cover" color="cover-ink" line-height="0.88" anchor="bottom" autofit="shrink">
+    <p>OUT BY</p>
+    <p>SEVEN.</p>
+  </text>
+  <text id="cover-note" x="64" y="640" width="480" height="46" font="cover-note" color="cover-ink" line-height="1.4">Twelve weeks, three cities, one promise: the evening is yours.</text>
+</slide>

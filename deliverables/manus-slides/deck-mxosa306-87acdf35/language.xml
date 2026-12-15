@@ -1,0 +1,25 @@
+<slide id="language">
+  <background color="bg"/>
+  <shape id="findings-panel" type="rect" x="720" y="56" width="560" height="664" fill="bg-grey"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="ink" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">问题　　谱系　<strong color="accent">语言</strong>　　神圣　　伦理</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="cjk-title" color="ink" line-height="1.2" autofit="shrink">文学的两个斜坡</text>
+  <text id="research-body" x="64" y="216" width="600" height="277.2" font="cjk-body" color="ink" line-height="1.5" autofit="shrink">
+    <p space-after="12">说出“这个女人”，她就立刻为我所用。词给予我存在，但它给我的是被剥夺存在的存在：语言以否定的方式消解物的直接性。</p>
+    <p>文学因此有两个斜坡：一侧朝向世界，语言在那里命名、交流、构造意义；另一侧朝向语言自身的存在，词语在那里不再是工具，而是物。</p>
+  </text>
+  <text id="findings-heading" x="768" y="96" width="448" height="36.96" font="cjk-subtitle" color="ink" wrap="false"><strong>语言的五个命题</strong></text>
+  <shape id="findings-rule" type="line" x="768" y="150" width="448" height="0" stroke="ink" stroke-width="2"/>
+  <shape id="findings-divider" type="line" x="836" y="168" width="0" height="472" stroke="ink" stroke-width="1"/>
+  <table id="findings" x="768" y="168" width="448" height="472" columns="92,356" font="cjk-caption" color="ink" align="left" line-height="1.4">
+    <tr><td color="accent"><p font="subtitle">01</p></td><td color="ink"><p font="cjk-small">语言是否定，也是谋杀</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">02</p></td><td color="ink"><p font="cjk-small">命名以物的死亡为代价</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">03</p></td><td color="ink"><p font="cjk-small">词给予的是缺席中的存在</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">04</p></td><td color="ink"><p font="cjk-small">两个斜坡同属一个运动</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">05</p></td><td color="ink"><p font="cjk-small">唤回的永远是缺席</p></td></tr>
+  </table>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="cjk-caption" size="14" color="muted">依据：《文学与死亡的权利》（1947—1948）</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">05</text>
+</slide>

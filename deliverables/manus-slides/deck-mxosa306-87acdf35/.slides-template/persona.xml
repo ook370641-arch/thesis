@@ -1,0 +1,23 @@
+<slide id="persona">
+  <background color="bg-grey"/>
+  <image id="persona-photo" x="749" y="56" width="531" height="664" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/persona-studio-woman-v2-545d75ac76b2.webp" fit="cover"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">Insight&#8195;&#8195;<strong color="accent">Audience</strong>&#8195;&#8195;Channels&#8195;&#8195;Timeline&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="title" color="ink" line-height="1.1" autofit="shrink">Meet the after-six explorer</text>
+  <text id="persona-traits" x="64" y="216" width="600" height="248" font="body" color="ink" line-height="1.3" autofit="shrink">
+    <ul>
+      <li space-after="10">Office workers aged 26–35 in big cities who log off by six and want daylight before dinner</li>
+      <li space-after="10">Reach a trail, river path or rooftop within 30 minutes of the office, often by bike</li>
+      <li>Choose where to go from friends’ posts and creator maps, rarely from paid ads</li>
+    </ul>
+  </text>
+  <shape id="persona-rule" type="line" x="64" y="480" width="600" height="0" stroke="line" stroke-width="1"/>
+  <text id="persona-num-1" x="64" y="496" width="296" height="88" font="num" color="ink" line-height="1" wrap="false">2.4</text>
+  <text id="persona-cap-1" x="64" y="592" width="296" height="52" font="small" color="muted" line-height="1.3">evening outings a month, on top of weekends</text>
+  <text id="persona-num-2" x="384" y="496" width="280" height="88" font="num" color="ink" line-height="1" wrap="false">68%</text>
+  <text id="persona-cap-2" x="384" y="592" width="280" height="52" font="small" color="muted" line-height="1.3">settle on a spot the same day, usually by 4 p.m.</text>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="caption" color="muted">Source: Fernway member survey, n = 1,200, March 2026 (sample data)</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">06</text>
+</slide>

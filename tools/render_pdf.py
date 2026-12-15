@@ -25,7 +25,7 @@ SRC = ROOT / "deliverables" / "论文初稿.docx"
 WORK = ROOT / "output" / "pdf"
 WPS = "/Applications/wpsoffice.app/Contents/MacOS/wpscli"
 
-MAP = {"宋体": "Songti SC", "黑体": "PingFang SC", "楷体": "Songti SC"}
+MAP = {"宋体": "Songti SC", "黑体": "Heiti SC", "楷体": "Songti SC"}
 
 
 def swap_fonts(src: Path, dst: Path):
@@ -37,10 +37,29 @@ def swap_fonts(src: Path, dst: Path):
             text = data.decode("utf-8")
             for old, new in MAP.items():
                 text = text.replace(f'"{old}"', f'"{new}"')
+            if item.filename == "word/styles.xml":
+                text = bold_headings(text)
             data = text.encode("utf-8")
         zout.writestr(item, data)
     zout.close()
     zin.close()
+
+
+def bold_headings(xml: str) -> str:
+    """渲染副本专用：给 1-3 级标题样式加 <w:b/>，让回退字体也有黑体的分量。"""
+    from lxml import etree
+
+    W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+    root = etree.fromstring(xml.encode("utf-8"))
+    for st in root.findall("{%s}style" % W):
+        if st.get("{%s}styleId" % W) not in ("3", "4", "5"):
+            continue
+        rpr = st.find("{%s}rPr" % W)
+        if rpr is None:
+            rpr = etree.SubElement(st, "{%s}rPr" % W)
+        if rpr.find("{%s}b" % W) is None:
+            rpr.insert(0, etree.Element("{%s}b" % W))
+    return etree.tostring(root, xml_declaration=True, encoding="UTF-8").decode("utf-8")
 
 
 def main() -> int:

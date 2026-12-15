@@ -1,0 +1,21 @@
+<slide id="agenda">
+  <background color="bg-grey"/>
+  <image id="agenda-photo" x="0" y="56" width="531" height="664" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/agenda-man-wine-lift.jpg" fit="cover"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">Insight&#8195;&#8195;Audience&#8195;&#8195;Channels&#8195;&#8195;Timeline&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="agenda-list" x="611" y="96" width="605" height="544" font="headline" color="ink" anchor="middle" autofit="shrink">
+    <p line-height="1.05">INSIGHT</p>
+    <p font="small" color="muted" line-height="1.3" space-after="18"><strong color="accent">01</strong>&#8195;Why weekday evenings are the new weekend</p>
+    <p line-height="1.05">AUDIENCE</p>
+    <p font="small" color="muted" line-height="1.3" space-after="18"><strong color="accent">02</strong>&#8195;Who the after-six explorer is</p>
+    <p line-height="1.05">CHANNELS</p>
+    <p font="small" color="muted" line-height="1.3" space-after="18"><strong color="accent">03</strong>&#8195;Where we show up and what each channel returns</p>
+    <p line-height="1.05">TIMELINE</p>
+    <p font="small" color="muted" line-height="1.3" space-after="18"><strong color="accent">04</strong>&#8195;Twelve weeks, May 6 to July 29</p>
+    <p line-height="1.05">BUDGET</p>
+    <p font="small" color="muted" line-height="1.3"><strong color="accent">05</strong>&#8195;$1.28M across five channels</p>
+  </text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">02</text>
+</slide>

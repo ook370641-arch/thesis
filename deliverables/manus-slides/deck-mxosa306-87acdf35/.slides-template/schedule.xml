@@ -1,0 +1,38 @@
+<slide id="schedule">
+  <background color="bg"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">Insight&#8195;&#8195;Audience&#8195;&#8195;Channels&#8195;&#8195;<strong color="accent">Timeline</strong>&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="page-title" x="64" y="96" width="600" height="128" font="title" color="ink" line-height="1.1" autofit="shrink">
+    <p>Spend peaks at launch</p>
+    <p font="small" color="muted" line-height="1.8">Three cities, May 6 to July 29. Shaded cells are live.</p>
+  </text>
+  <shape id="head-ws" type="rect" x="64" y="240" width="208" height="63" fill="bg-dark"/>
+  <shape id="head-tease" type="rect" x="276" y="240" width="252" height="63" fill="bg-dark"/>
+  <shape id="head-launch" type="rect" x="532" y="240" width="252" height="63" fill="bg-dark"/>
+  <shape id="head-sustain" type="rect" x="788" y="240" width="252" height="63" fill="bg-dark"/>
+  <shape id="head-target" type="rect" x="1044" y="240" width="172" height="63" fill="bg-dark"/>
+  <shape id="live-r1-tease" type="rect" x="276" y="307" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r1-launch" type="rect" x="532" y="307" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r1-sustain" type="rect" x="788" y="307" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r2-launch" type="rect" x="532" y="374" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r2-sustain" type="rect" x="788" y="374" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r3-launch" type="rect" x="532" y="441" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r3-sustain" type="rect" x="788" y="441" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r4-tease" type="rect" x="276" y="508" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r4-launch" type="rect" x="532" y="508" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r5-tease" type="rect" x="276" y="575" width="252" height="63" fill="bg-grey"/>
+  <shape id="live-r5-launch" type="rect" x="532" y="575" width="252" height="63" fill="bg-grey"/>
+  <shape id="schedule-rule" type="line" x="64" y="650" width="1152" height="0" stroke="ink" stroke-width="2"/>
+  <table id="schedule-table" x="64" y="238" width="1152" height="402" columns="24,160,52,204,52,204,52,204,52,124,24" rows="67,67,67,67,67,67" font="table" color="ink" align="left" line-height="1.25">
+    <tr><td></td><td color="on-dark"><p font="table"><strong>Workstream</strong></p></td><td></td><td color="on-dark"><p font="table"><strong>Tease</strong> <span color="muted-on-dark">from May 6</span></p></td><td></td><td color="accent-on-dark"><p font="table"><strong>Launch</strong> <span color="muted-on-dark">from May 20</span></p></td><td></td><td color="on-dark"><p font="table"><strong>Sustain</strong> <span color="muted-on-dark">from Jun 24</span></p></td><td></td><td color="on-dark"><p font="table" align="right"><strong>Target</strong></p></td><td></td></tr>
+    <tr><td></td><td color="ink"><p font="table"><strong>Creators</strong></p></td><td></td><td color="ink"><p font="table">30 creator teasers</p></td><td></td><td color="ink"><p font="table">Route drops in 3 cities</p></td><td></td><td color="ink"><p font="table">Member-made routes</p></td><td></td><td color="ink"><p font="table" align="right">4.2M views</p></td><td></td></tr>
+    <tr><td></td><td color="ink"><p font="table"><strong>Pop-ups</strong></p></td><td></td><td></td><td></td><td color="ink"><p font="table">Six Thursday pop-ups</p></td><td></td><td color="ink"><p font="table">Two closing parties</p></td><td></td><td color="ink"><p font="table" align="right">18K sign-ups</p></td><td></td></tr>
+    <tr><td></td><td color="ink"><p font="table"><strong>Retail media</strong></p></td><td></td><td></td><td></td><td color="ink"><p font="table">Retarget video viewers</p></td><td></td><td color="ink"><p font="table">Capsule range push</p></td><td></td><td color="ink"><p font="table" align="right">3.1% CVR</p></td><td></td></tr>
+    <tr><td></td><td color="ink"><p font="table"><strong>OOH and transit</strong></p></td><td></td><td color="ink"><p font="table">Posters in 2 cities</p></td><td></td><td color="ink"><p font="table">Full transit takeover</p></td><td></td><td></td><td></td><td color="ink"><p font="table" align="right">+8 pts recall</p></td><td></td></tr>
+    <tr><td></td><td color="ink"><p font="table"><strong>Brand film</strong></p></td><td></td><td color="ink"><p font="table">60-second premiere</p></td><td></td><td color="ink"><p font="table">15-second cut-downs</p></td><td></td><td></td><td></td><td color="ink"><p font="table" align="right">1.5M views</p></td><td></td></tr>
+  </table>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="caption" color="muted">Source: Fernway media plan v3, April 2026 (sample data)</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">10</text>
+</slide>

@@ -1,0 +1,63 @@
+<design>
+  <size width="1280" height="720"></size>
+  <color name="bg" value="#FFFFFF"/>
+  <color name="bg-grey" value="#D8D8D4"/>
+  <color name="bg-dark" value="#111111"/>
+  <color name="ink" value="#111111"/>
+  <color name="muted" value="#505050"/>
+  <color name="muted-on-dark" value="#B3B3B3"/>
+  <color name="primary" value="#111111"/>
+  <color name="accent" value="#801C2D"/>
+  <color name="accent-on-dark" value="#E88B9B"/>
+  <color name="line" value="#6E6E6E"/>
+  <color name="on-dark" value="#FFFFFF"/>
+  <color name="chart-1" value="#801C2D"/>
+  <color name="chart-2" value="#8C8C8C"/>
+  <color name="chart-3" value="#111111"/>
+  <color name="chart-4" value="#B85868"/>
+  <color name="chart-5" value="#505050"/>
+  <color name="cover-field" value="#571721"/>
+  <color name="cover-ink" value="#F5E4D7"/>
+  <color name="cover-muted" value="#D9B3AA"/>
+  <font name="cover" family="Archivo Black" size="148"/>
+  <font name="cover-m" family="Archivo Black" size="128"/>
+  <font name="cover-long" family="Archivo Black" size="111"/>
+  <font name="closing" family="Archivo Black" size="128"/>
+  <font name="closing-m" family="Archivo Black" size="111"/>
+  <font name="closing-s" family="Archivo Black" size="96"/>
+  <font name="cover-label" family="Archivo" size="14"/>
+  <font name="cover-note" family="Archivo" size="16"/>
+  <font name="mega" family="Archivo Black" size="280"/>
+  <font name="display" family="Archivo Black" size="112"/>
+  <font name="display-m" family="Archivo Black" size="98"/>
+  <font name="display-s" family="Archivo Black" size="84"/>
+  <font name="title" family="Archivo Black" size="40"/>
+  <font name="title-s" family="Archivo Black" size="35"/>
+  <font name="title-xs" family="Archivo Black" size="30"/>
+  <font name="headline" family="Archivo Black" size="44"/>
+  <font name="headline-m" family="Archivo Black" size="38"/>
+  <font name="headline-s" family="Archivo Black" size="34"/>
+  <font name="num" family="Archivo Black" size="80"/>
+  <font name="subtitle" family="Archivo Black" size="28"/>
+  <font name="brand" family="Archivo Black" size="16"/>
+  <font name="page-num" family="Archivo Black" size="20"/>
+  <font name="body" family="Archivo" size="24"/>
+  <font name="small" family="Archivo" size="20"/>
+  <font name="caption" family="Archivo" size="16"/>
+  <font name="nav" family="Archivo" size="16"/>
+  <font name="chart" family="Archivo" size="18"/>
+  <font name="table" family="Archivo" size="18"/>
+  <font name="cjk-cover" family="Noto Serif SC" size="148"/>
+  <font name="cjk-display" family="Noto Serif SC" size="112"/>
+  <font name="cjk-display-m" family="Noto Serif SC" size="98"/>
+  <font name="cjk-display-s" family="Noto Serif SC" size="84"/>
+  <font name="cjk-headline" family="Noto Serif SC" size="44"/>
+  <font name="cjk-headline-m" family="Noto Serif SC" size="38"/>
+  <font name="cjk-title" family="Noto Serif SC" size="40"/>
+  <font name="cjk-title-s" family="Noto Serif SC" size="35"/>
+  <font name="cjk-subtitle" family="Noto Serif SC" size="28"/>
+  <font name="cjk-num" family="Noto Serif SC" size="80"/>
+  <font name="cjk-body" family="Noto Sans SC" size="24"/>
+  <font name="cjk-small" family="Noto Sans SC" size="20"/>
+  <font name="cjk-caption" family="Noto Sans SC" size="16"/>
+</design>

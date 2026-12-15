@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build deliverables/论文初稿.md and a formatted .docx from material/draft2.
+"""Build deliverables/论文初稿.md and a formatted .docx from material/draft3.
 
 Run:
     UV_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple \
@@ -22,20 +22,25 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parent.parent
-DRAFT = ROOT / "material" / "draft2"
+DRAFT = ROOT / "material" / "draft3"
 OUT = ROOT / "deliverables"
 ORDER = [
     "01-摘要.md",
-    "00-绪论.md",
-    "11-萨特.md",
-    "12-梅洛庞蒂.md",
-    "13-过渡.md",
+    "00-导论.md",
+    "11-heidegger.md",
+    "12-sartre.md",
+    "13-merleau.md",
+    "14-过渡.md",
     "21-文学与死亡的权利.md",
     "22-文学空间.md",
-    "23-禁令与神圣.md",
-    "31-il-y-a.md",
-    "32-中性与他人.md",
-    "33-无限之债.md",
+    "23-外部与中性.md",
+    "31-禁令与神圣.md",
+    "32-否定神学.md",
+    "33-无神圣的神圣.md",
+    "34-马里翁.md",
+    "41-il-y-a.md",
+    "42-中性与他人.md",
+    "43-无限之债.md",
     "40-结论.md",
     "90-参考文献.md",
 ]
@@ -321,8 +326,7 @@ def build_cover(doc, logo: Path):
     created.append(p._p)
     for _ in range(2):
         para("", 12)
-    para("硕士学位论文", 30, EA_HEAD, EA_HEAD)
-    para("（初 稿）", 14, EA_HEAD, EA_HEAD)
+    para("硕士研究生学位论文", 30, EA_HEAD, EA_HEAD)
     for _ in range(2):
         para("", 12)
     para("现象与还原的极限", 22, EA_HEAD, EA_HEAD)
@@ -369,7 +373,21 @@ def build_cover(doc, logo: Path):
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
-    body = "\n\n".join((DRAFT / n).read_text(encoding="utf-8").strip() for n in ORDER) + "\n"
+    def renumber(text: str, idx: int) -> str:
+        mapping: dict[str, str] = {}
+
+        def repl(m):
+            label = m.group(1)
+            if label not in mapping:
+                mapping[label] = f"{idx}-{len(mapping) + 1}"
+            return f"[^{mapping[label]}]"
+
+        return re.sub(r"\[\^([^\]]+)\]", repl, text)
+
+    body = "\n\n".join(
+        renumber((DRAFT / n).read_text(encoding="utf-8").strip(), i)
+        for i, n in enumerate(ORDER, 1)
+    ) + "\n"
     md = OUT / "论文初稿.md"
     md.write_text(body, encoding="utf-8")
 
@@ -418,11 +436,11 @@ def main() -> int:
 
     intro_p = None
     for p in doc.paragraphs:
-        if p.style.name == "Heading 1" and p.text.strip().startswith("绪论"):
+        if p.style.name == "Heading 1" and p.text.strip().startswith(("导论", "绪论")):
             intro_p = p
             break
     if intro_p is None:
-        raise RuntimeError("绪论 heading not found")
+        raise RuntimeError("导论 heading not found")
 
     entries = toc_entries(doc)
     pages = {}

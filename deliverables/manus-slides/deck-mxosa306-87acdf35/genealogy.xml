@@ -1,0 +1,35 @@
+<slide id="genealogy">
+  <background color="bg-dark"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="on-dark" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted-on-dark" align="center" wrap="false">问题　<strong color="accent-on-dark">谱系</strong>　　语言　　神圣　　伦理</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted-on-dark" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="640" height="96" font="cjk-title" color="on-dark" line-height="1.15" autofit="shrink">三个豁口，一个被保留的“此”</text>
+  <text id="strategy-intro" x="720" y="96" width="496" height="96" font="cjk-small" color="muted-on-dark" line-height="1.45">胡塞尔之后，三位现象学家各自打开一个豁口，又各自把新现象收回一个显现的场所。</text>
+  <shape id="rule-1" type="line" x="64" y="216" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-1" x="64" y="232" width="300" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>海德格尔</strong></text>
+  <text id="channels-1" x="64" y="284" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">上手与在手 · 此在的能</text>
+  <text id="desc-1" x="384" y="232" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">非对象化拆解了理论态度，但存在的敞开仍需一个“此”。</text>
+  <text id="kpi-1" x="944" y="232" width="272" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>保留“此”</strong></text>
+  <text id="kpi-label-1" x="944" y="284" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">此在的敞开</text>
+  <shape id="rule-2" type="line" x="64" y="322" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-2" x="64" y="338" width="300" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>萨特</strong></text>
+  <text id="channels-2" x="64" y="390" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">词与物 · 诗与散文</text>
+  <text id="desc-2" x="384" y="338" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">诗人把词当物；散文之词透明地介入世界，词的物性被隔离在诗里。</text>
+  <text id="kpi-2" x="944" y="338" width="272" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>隔离物性</strong></text>
+  <text id="kpi-label-2" x="944" y="390" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">诗的审美例外</text>
+  <shape id="rule-3" type="line" x="64" y="428" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-3" x="64" y="444" width="300" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>梅洛-庞蒂</strong></text>
+  <text id="channels-3" x="64" y="496" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">彻底还原的不可能性</text>
+  <text id="desc-3" x="384" y="444" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">反思永远发生在世界之中；剩余随即被收回身体与在世。</text>
+  <text id="kpi-3" x="944" y="444" width="272" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>收回剩余</strong></text>
+  <text id="kpi-label-3" x="944" y="496" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">身体与世界</text>
+  <shape id="rule-4" type="line" x="64" y="534" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-4" x="64" y="550" width="300" height="48" font="cjk-headline" color="accent-on-dark" line-height="1" wrap="false" autofit="shrink"><strong>布朗肖</strong></text>
+  <text id="channels-4" x="64" y="602" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">语言与外部</text>
+  <text id="desc-4" x="384" y="550" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">撤离显现的锚点：不再有此在、世界与澄明，只剩下无人称的“有”。</text>
+  <text id="kpi-4" x="944" y="550" width="272" height="48" font="cjk-headline" color="accent-on-dark" line-height="1" wrap="false" autofit="shrink"><strong>撤离锚点</strong></text>
+  <text id="kpi-label-4" x="944" y="602" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">无人称的“有”</text>
+  <shape id="rule-5" type="line" x="64" y="640" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">04</text>
+</slide>

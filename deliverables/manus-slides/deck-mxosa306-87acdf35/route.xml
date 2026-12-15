@@ -1,0 +1,21 @@
+<slide id="route">
+  <background color="bg-grey"/>
+  <image id="agenda-photo" x="0" y="56" width="531" height="664" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/agenda-manuscript-bce3ca3519e3.jpg" fit="cover"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="ink" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">问题　谱系　　语言　　神圣　　伦理</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="agenda-list" x="611" y="96" width="605" height="544" font="cjk-headline" color="ink" anchor="middle" autofit="shrink">
+    <p line-height="1.05"><strong>进路</strong></p>
+    <p font="cjk-small" color="muted" line-height="1.4" space-after="18"><strong color="accent">01</strong>　文本细读为主，辅以概念谱系与比较</p>
+    <p line-height="1.05"><strong>谱系</strong></p>
+    <p font="cjk-small" color="muted" line-height="1.4" space-after="18"><strong color="accent">02</strong>　海德格尔、萨特、梅洛-庞蒂：豁口与被保留的“此”</p>
+    <p line-height="1.05"><strong>语言</strong></p>
+    <p font="cjk-small" color="muted" line-height="1.4" space-after="18"><strong color="accent">03</strong>　《文学与死亡的权利》：语言作为谋杀</p>
+    <p line-height="1.05"><strong>神圣</strong></p>
+    <p font="cjk-small" color="muted" line-height="1.4" space-after="18"><strong color="accent">04</strong>　禁令、否定神学与“无神圣的神圣”</p>
+    <p line-height="1.05"><strong>伦理</strong></p>
+    <p font="cjk-small" color="muted" line-height="1.4"><strong color="accent">05</strong>　与列维纳斯：il y a、中性与他人</p>
+  </text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">03</text>
+</slide>

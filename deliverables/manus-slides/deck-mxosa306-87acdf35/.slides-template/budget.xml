@@ -1,0 +1,31 @@
+<slide id="budget">
+  <background color="bg"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">Insight&#8195;&#8195;Audience&#8195;&#8195;Channels&#8195;&#8195;Timeline&#8195;&#8195;<strong color="accent">Budget</strong></text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="title" color="ink" line-height="1.1" autofit="shrink">Creators get <span color="accent">38%</span> of spend</text>
+  <table id="budget-table" x="64" y="216" width="600" height="316" columns="40,280,140,140" rows="56,auto,auto,auto,auto,auto" font="table" color="ink" align="left" line-height="1.25">
+    <tr><td></td><td color="muted"><p font="table">Channel</p></td><td color="muted"><p font="table">Amount ($K)</p></td><td color="muted"><p font="table" align="right">Share (%)</p></td></tr>
+    <tr><td color="chart-1"><p font="subtitle">•</p></td><td color="ink"><p font="table">Creators and social</p></td><td color="ink"><p font="table">486</p></td><td color="accent"><p font="table" align="right"><strong>38</strong></p></td></tr>
+    <tr><td color="chart-2"><p font="subtitle">•</p></td><td color="ink"><p font="table">Pop-ups and city events</p></td><td color="ink"><p font="table">282</p></td><td color="ink"><p font="table" align="right"><strong>22</strong></p></td></tr>
+    <tr><td color="chart-5"><p font="subtitle">•</p></td><td color="ink"><p font="table">Retail media</p></td><td color="ink"><p font="table">230</p></td><td color="ink"><p font="table" align="right"><strong>18</strong></p></td></tr>
+    <tr><td color="chart-4"><p font="subtitle">•</p></td><td color="ink"><p font="table">OOH and transit</p></td><td color="ink"><p font="table">154</p></td><td color="ink"><p font="table" align="right"><strong>12</strong></p></td></tr>
+    <tr><td color="chart-3"><p font="subtitle">•</p></td><td color="ink"><p font="table">Brand film</p></td><td color="ink"><p font="table">128</p></td><td color="ink"><p font="table" align="right"><strong>10</strong></p></td></tr>
+  </table>
+  <shape id="budget-head-rule" type="line" x="64" y="272" width="600" height="0" stroke="ink" stroke-width="2"/>
+  <shape id="budget-total-rule" type="line" x="64" y="544" width="600" height="0" stroke="line" stroke-width="1"/>
+  <table id="budget-total" x="64" y="556" width="600" height="48" columns="40,280,140,140" font="table" color="ink" align="left" line-height="1.25">
+    <tr><td></td><td color="ink"><p font="table"><strong>Total</strong></p></td><td color="ink"><p font="table"><strong>1,280</strong></p></td><td color="ink"><p font="table" align="right"><strong>100</strong></p></td></tr>
+  </table>
+  <text id="budget-note" x="64" y="620" width="600" height="32" font="small" color="muted" line-height="1.3">Up 33% on 2025’s $960K, mostly for creators and pop-ups.</text>
+  <chart id="budget-donut" type="donut" x="720" y="128" width="496" height="496" font="chart" text-size="18" text-color="ink" categories="Creators and social,Pop-ups and city events,Retail media,OOH and transit,Brand film" color="chart-1,chart-2,chart-5,chart-4,chart-3" legend="none" data-labels="false" hole-size="0.62">
+    <series name="Budget" values="486,282,230,154,128"/>
+  </chart>
+  <text id="donut-center" x="828" y="336" width="280" height="80" font="headline" color="ink" align="center" anchor="middle" line-height="1" autofit="shrink">
+    <p>$1.28M</p>
+    <p font="small" color="muted" line-height="1.3">total budget</p>
+  </text>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="caption" color="muted">Source: Fernway summer 2026 media plan v3 (sample data)</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">11</text>
+</slide>

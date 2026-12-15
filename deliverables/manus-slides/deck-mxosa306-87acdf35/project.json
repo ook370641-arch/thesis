@@ -1,0 +1,175 @@
+{
+  "id": "deck-mxosa306-87acdf35",
+  "title": "现象与还原的极限——论布朗肖的文学现象学",
+  "designType": "deck",
+  "resourceUri": "manus-resource://manus-slides/deck/deck-mxosa306-87acdf35",
+  "widgetUri": "manus-widget://manus-slides/studio/deck/deck-mxosa306-87acdf35",
+  "versionId": "v-mxosli41-9cc2ee8d",
+  "projectDir": "/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35",
+  "activeFile": "work.xml",
+  "files": [
+    {
+      "path": "design.xml",
+      "mimeType": "text/xml",
+      "title": "design.xml",
+      "content": "<design>\n  <size width=\"1280\" height=\"720\"></size>\n  <color name=\"bg\" value=\"#FFFFFF\"/>\n  <color name=\"bg-grey\" value=\"#D8D8D4\"/>\n  <color name=\"bg-dark\" value=\"#111111\"/>\n  <color name=\"ink\" value=\"#111111\"/>\n  <color name=\"muted\" value=\"#505050\"/>\n  <color name=\"muted-on-dark\" value=\"#B3B3B3\"/>\n  <color name=\"primary\" value=\"#111111\"/>\n  <color name=\"accent\" value=\"#801C2D\"/>\n  <color name=\"accent-on-dark\" value=\"#E88B9B\"/>\n  <color name=\"line\" value=\"#6E6E6E\"/>\n  <color name=\"on-dark\" value=\"#FFFFFF\"/>\n  <color name=\"chart-1\" value=\"#801C2D\"/>\n  <color name=\"chart-2\" value=\"#8C8C8C\"/>\n  <color name=\"chart-3\" value=\"#111111\"/>\n  <color name=\"chart-4\" value=\"#B85868\"/>\n  <color name=\"chart-5\" value=\"#505050\"/>\n  <color name=\"cover-field\" value=\"#571721\"/>\n  <color name=\"cover-ink\" value=\"#F5E4D7\"/>\n  <color name=\"cover-muted\" value=\"#D9B3AA\"/>\n  <font name=\"cover\" family=\"Archivo Black\" size=\"148\"/>\n  <font name=\"cover-m\" family=\"Archivo Black\" size=\"128\"/>\n  <font name=\"cover-long\" family=\"Archivo Black\" size=\"111\"/>\n  <font name=\"closing\" family=\"Archivo Black\" size=\"128\"/>\n  <font name=\"closing-m\" family=\"Archivo Black\" size=\"111\"/>\n  <font name=\"closing-s\" family=\"Archivo Black\" size=\"96\"/>\n  <font name=\"cover-label\" family=\"Archivo\" size=\"14\"/>\n  <font name=\"cover-note\" family=\"Archivo\" size=\"16\"/>\n  <font name=\"mega\" family=\"Archivo Black\" size=\"280\"/>\n  <font name=\"display\" family=\"Archivo Black\" size=\"112\"/>\n  <font name=\"display-m\" family=\"Archivo Black\" size=\"98\"/>\n  <font name=\"display-s\" family=\"Archivo Black\" size=\"84\"/>\n  <font name=\"title\" family=\"Archivo Black\" size=\"40\"/>\n  <font name=\"title-s\" family=\"Archivo Black\" size=\"35\"/>\n  <font name=\"title-xs\" family=\"Archivo Black\" size=\"30\"/>\n  <font name=\"headline\" family=\"Archivo Black\" size=\"44\"/>\n  <font name=\"headline-m\" family=\"Archivo Black\" size=\"38\"/>\n  <font name=\"headline-s\" family=\"Archivo Black\" size=\"34\"/>\n  <font name=\"num\" family=\"Archivo Black\" size=\"80\"/>\n  <font name=\"subtitle\" family=\"Archivo Black\" size=\"28\"/>\n  <font name=\"brand\" family=\"Archivo Black\" size=\"16\"/>\n  <font name=\"page-num\" family=\"Archivo Black\" size=\"20\"/>\n  <font name=\"body\" family=\"Archivo\" size=\"24\"/>\n  <font name=\"small\" family=\"Archivo\" size=\"20\"/>\n  <font name=\"caption\" family=\"Archivo\" size=\"16\"/>\n  <font name=\"nav\" family=\"Archivo\" size=\"16\"/>\n  <font name=\"chart\" family=\"Archivo\" size=\"18\"/>\n  <font name=\"table\" family=\"Archivo\" size=\"18\"/>\n  <font name=\"cjk-cover\" family=\"Noto Serif SC\" size=\"148\"/>\n  <font name=\"cjk-display\" family=\"Noto Serif SC\" size=\"112\"/>\n  <font name=\"cjk-display-m\" family=\"Noto Serif SC\" size=\"98\"/>\n  <font name=\"cjk-display-s\" family=\"Noto Serif SC\" size=\"84\"/>\n  <font name=\"cjk-headline\" family=\"Noto Serif SC\" size=\"44\"/>\n  <font name=\"cjk-headline-m\" family=\"Noto Serif SC\" size=\"38\"/>\n  <font name=\"cjk-title\" family=\"Noto Serif SC\" size=\"40\"/>\n  <font name=\"cjk-title-s\" family=\"Noto Serif SC\" size=\"35\"/>\n  <font name=\"cjk-subtitle\" family=\"Noto Serif SC\" size=\"28\"/>\n  <font name=\"cjk-num\" family=\"Noto Serif SC\" size=\"80\"/>\n  <font name=\"cjk-body\" family=\"Noto Sans SC\" size=\"24\"/>\n  <font name=\"cjk-small\" family=\"Noto Sans SC\" size=\"20\"/>\n  <font name=\"cjk-caption\" family=\"Noto Sans SC\" size=\"16\"/>\n</design>"
+    },
+    {
+      "path": "cover.xml",
+      "mimeType": "text/xml",
+      "title": "cover.xml",
+      "content": "<slide id=\"cover\">\n  <background type=\"image\" src=\"/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/cover-night-field-03380d85445a.jpg\" fit=\"cover\">\n    <overlay direction=\"0\">\n      <stop offset=\"0%\" color=\"cover-field\"/>\n      <stop offset=\"44%\" color=\"cover-field\"/>\n      <stop offset=\"62%\" color=\"#57172100\"/>\n    </overlay>\n  </background>\n  <text id=\"cover-label-left\" x=\"64\" y=\"36\" width=\"620\" height=\"20\" font=\"cjk-caption\" size=\"15\" color=\"cover-ink\" wrap=\"false\"><strong>南京大学　哲学学院　外国哲学</strong></text>\n  <shape id=\"cover-label-plate\" type=\"rect\" x=\"1136\" y=\"28\" width=\"92\" height=\"36\" fill=\"#531F27EB\"/>\n  <text id=\"cover-label-right\" x=\"1136\" y=\"28\" width=\"92\" height=\"36\" font=\"cover-label\" color=\"cover-ink\" align=\"center\" anchor=\"middle\" wrap=\"false\"><strong>2026.12.16</strong></text>\n  <text id=\"cover-title\" x=\"64\" y=\"188.72\" width=\"1152\" height=\"423.28\" font=\"cjk-cover\" size=\"128\" color=\"cover-ink\" line-height=\"1.15\" anchor=\"bottom\" autofit=\"shrink\">\n    <p><strong>现象与还原的极限</strong></p>\n    <p size=\"44\">——论布朗肖的文学现象学</p>\n  </text>\n  <text id=\"cover-note\" x=\"64\" y=\"640\" width=\"640\" height=\"46\" font=\"cjk-caption\" color=\"cover-muted\" line-height=\"1.4\">答辩人：余浩洋　　指导教师：王恒　教授</text>\n</slide>"
+    },
+    {
+      "path": "question.xml",
+      "mimeType": "text/xml",
+      "title": "question.xml",
+      "content": "<slide id=\"question\">\n  <background color=\"bg-dark\"/>\n  <text id=\"nav-brand\" x=\"64\" y=\"18\" width=\"300\" height=\"20\" font=\"cjk-caption\" size=\"15\" color=\"on-dark\" wrap=\"false\"><strong>现象与还原的极限</strong></text>\n  <text id=\"nav-chapters\" x=\"340\" y=\"18\" width=\"600\" height=\"20\" font=\"nav\" color=\"muted-on-dark\" align=\"center\" wrap=\"false\"><strong color=\"accent-on-dark\">问题</strong>　谱系　　语言　　神圣　　伦理</text>\n  <text id=\"nav-meta\" x=\"996\" y=\"18\" width=\"220\" height=\"20\" font=\"cjk-caption\" size=\"14\" color=\"muted-on-dark\" align=\"right\" wrap=\"false\">余浩洋　2026.12.16</text>\n  <text id=\"page-title\" x=\"64\" y=\"96\" width=\"760\" height=\"96\" font=\"cjk-title\" color=\"on-dark\" line-height=\"1.15\" autofit=\"shrink\">还原的尽头，还剩什么？</text>\n  <text id=\"kn-num\" x=\"64\" y=\"200\" width=\"1152\" height=\"296\" font=\"cjk-body\" size=\"240\" color=\"on-dark\" line-height=\"1\" wrap=\"false\"><strong>我不能</strong></text>\n  <shape id=\"kn-rule\" type=\"line\" x=\"64\" y=\"512\" width=\"1152\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <text id=\"kn-cap\" x=\"64\" y=\"536\" width=\"600\" height=\"104\" font=\"cjk-body\" color=\"on-dark\" line-height=\"1.45\">现象学的“我”总是一个能够的“我”。布朗肖的写作把还原推到执行者身上：还原所悬搁的不只是对象，还有执行悬搁的主体。</text>\n  <text id=\"kn-detail\" x=\"720\" y=\"536\" width=\"496\" height=\"104\" font=\"cjk-small\" color=\"muted-on-dark\" line-height=\"1.5\">问题于是不再是<strong color=\"accent-on-dark\">“现象学是否失败”</strong>，而是：当执行还原的“我”失去能力，还原所遇到的究竟是什么。</text>\n  <text id=\"footer-source\" x=\"64\" y=\"668\" width=\"760\" height=\"24\" font=\"cjk-caption\" size=\"14\" color=\"muted-on-dark\">依据：论文摘要、导论“两份证言”与“还原及其剩余”</text>\n  <shape id=\"page-square\" type=\"rect\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" fill=\"accent\"/>\n  <text id=\"page-num\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" font=\"page-num\" color=\"on-dark\" align=\"center\" anchor=\"middle\" wrap=\"false\">02</text>\n</slide>"
+    },
+    {
+      "path": "route.xml",
+      "mimeType": "text/xml",
+      "title": "route.xml",
+      "content": "<slide id=\"route\">\n  <background color=\"bg-grey\"/>\n  <image id=\"agenda-photo\" x=\"0\" y=\"56\" width=\"531\" height=\"664\" src=\"/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/agenda-manuscript-bce3ca3519e3.jpg\" fit=\"cover\"/>\n  <text id=\"nav-brand\" x=\"64\" y=\"18\" width=\"300\" height=\"20\" font=\"cjk-caption\" size=\"15\" color=\"ink\" wrap=\"false\"><strong>现象与还原的极限</strong></text>\n  <text id=\"nav-chapters\" x=\"340\" y=\"18\" width=\"600\" height=\"20\" font=\"nav\" color=\"muted\" align=\"center\" wrap=\"false\">问题　谱系　　语言　　神圣　　伦理</text>\n  <text id=\"nav-meta\" x=\"996\" y=\"18\" width=\"220\" height=\"20\" font=\"cjk-caption\" size=\"14\" color=\"muted\" align=\"right\" wrap=\"false\">余浩洋　2026.12.16</text>\n  <text id=\"agenda-list\" x=\"611\" y=\"96\" width=\"605\" height=\"544\" font=\"cjk-headline\" color=\"ink\" anchor=\"middle\" autofit=\"shrink\">\n    <p line-height=\"1.05\"><strong>进路</strong></p>\n    <p font=\"cjk-small\" color=\"muted\" line-height=\"1.4\" space-after=\"18\"><strong color=\"accent\">01</strong>　文本细读为主，辅以概念谱系与比较</p>\n    <p line-height=\"1.05\"><strong>谱系</strong></p>\n    <p font=\"cjk-small\" color=\"muted\" line-height=\"1.4\" space-after=\"18\"><strong color=\"accent\">02</strong>　海德格尔、萨特、梅洛-庞蒂：豁口与被保留的“此”</p>\n    <p line-height=\"1.05\"><strong>语言</strong></p>\n    <p font=\"cjk-small\" color=\"muted\" line-height=\"1.4\" space-after=\"18\"><strong color=\"accent\">03</strong>　《文学与死亡的权利》：语言作为谋杀</p>\n    <p line-height=\"1.05\"><strong>神圣</strong></p>\n    <p font=\"cjk-small\" color=\"muted\" line-height=\"1.4\" space-after=\"18\"><strong color=\"accent\">04</strong>　禁令、否定神学与“无神圣的神圣”</p>\n    <p line-height=\"1.05\"><strong>伦理</strong></p>\n    <p font=\"cjk-small\" color=\"muted\" line-height=\"1.4\"><strong color=\"accent\">05</strong>　与列维纳斯：il y a、中性与他人</p>\n  </text>\n  <shape id=\"page-square\" type=\"rect\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" fill=\"accent\"/>\n  <text id=\"page-num\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" font=\"page-num\" color=\"on-dark\" align=\"center\" anchor=\"middle\" wrap=\"false\">03</text>\n</slide>"
+    },
+    {
+      "path": "genealogy.xml",
+      "mimeType": "text/xml",
+      "title": "genealogy.xml",
+      "content": "<slide id=\"genealogy\">\n  <background color=\"bg-dark\"/>\n  <text id=\"nav-brand\" x=\"64\" y=\"18\" width=\"300\" height=\"20\" font=\"cjk-caption\" size=\"15\" color=\"on-dark\" wrap=\"false\"><strong>现象与还原的极限</strong></text>\n  <text id=\"nav-chapters\" x=\"340\" y=\"18\" width=\"600\" height=\"20\" font=\"nav\" color=\"muted-on-dark\" align=\"center\" wrap=\"false\">问题　<strong color=\"accent-on-dark\">谱系</strong>　　语言　　神圣　　伦理</text>\n  <text id=\"nav-meta\" x=\"996\" y=\"18\" width=\"220\" height=\"20\" font=\"cjk-caption\" size=\"14\" color=\"muted-on-dark\" align=\"right\" wrap=\"false\">余浩洋　2026.12.16</text>\n  <text id=\"page-title\" x=\"64\" y=\"96\" width=\"640\" height=\"96\" font=\"cjk-title\" color=\"on-dark\" line-height=\"1.15\" autofit=\"shrink\">三个豁口，一个被保留的“此”</text>\n  <text id=\"strategy-intro\" x=\"720\" y=\"96\" width=\"496\" height=\"96\" font=\"cjk-small\" color=\"muted-on-dark\" line-height=\"1.45\">胡塞尔之后，三位现象学家各自打开一个豁口，又各自把新现象收回一个显现的场所。</text>\n  <shape id=\"rule-1\" type=\"line\" x=\"64\" y=\"216\" width=\"1152\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <text id=\"stage-1\" x=\"64\" y=\"232\" width=\"300\" height=\"48\" font=\"cjk-headline\" color=\"on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>海德格尔</strong></text>\n  <text id=\"channels-1\" x=\"64\" y=\"284\" width=\"300\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">上手与在手 · 此在的能</text>\n  <text id=\"desc-1\" x=\"384\" y=\"232\" width=\"520\" height=\"65\" font=\"cjk-caption\" size=\"19\" color=\"on-dark\" line-height=\"1.4\">非对象化拆解了理论态度，但存在的敞开仍需一个“此”。</text>\n  <text id=\"kpi-1\" x=\"944\" y=\"232\" width=\"272\" height=\"48\" font=\"cjk-headline\" color=\"on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>保留“此”</strong></text>\n  <text id=\"kpi-label-1\" x=\"944\" y=\"284\" width=\"272\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">此在的敞开</text>\n  <shape id=\"rule-2\" type=\"line\" x=\"64\" y=\"322\" width=\"1152\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <text id=\"stage-2\" x=\"64\" y=\"338\" width=\"300\" height=\"48\" font=\"cjk-headline\" color=\"on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>萨特</strong></text>\n  <text id=\"channels-2\" x=\"64\" y=\"390\" width=\"300\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">词与物 · 诗与散文</text>\n  <text id=\"desc-2\" x=\"384\" y=\"338\" width=\"520\" height=\"65\" font=\"cjk-caption\" size=\"19\" color=\"on-dark\" line-height=\"1.4\">诗人把词当物；散文之词透明地介入世界，词的物性被隔离在诗里。</text>\n  <text id=\"kpi-2\" x=\"944\" y=\"338\" width=\"272\" height=\"48\" font=\"cjk-headline\" color=\"on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>隔离物性</strong></text>\n  <text id=\"kpi-label-2\" x=\"944\" y=\"390\" width=\"272\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">诗的审美例外</text>\n  <shape id=\"rule-3\" type=\"line\" x=\"64\" y=\"428\" width=\"1152\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <text id=\"stage-3\" x=\"64\" y=\"444\" width=\"300\" height=\"48\" font=\"cjk-headline\" color=\"on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>梅洛-庞蒂</strong></text>\n  <text id=\"channels-3\" x=\"64\" y=\"496\" width=\"300\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">彻底还原的不可能性</text>\n  <text id=\"desc-3\" x=\"384\" y=\"444\" width=\"520\" height=\"65\" font=\"cjk-caption\" size=\"19\" color=\"on-dark\" line-height=\"1.4\">反思永远发生在世界之中；剩余随即被收回身体与在世。</text>\n  <text id=\"kpi-3\" x=\"944\" y=\"444\" width=\"272\" height=\"48\" font=\"cjk-headline\" color=\"on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>收回剩余</strong></text>\n  <text id=\"kpi-label-3\" x=\"944\" y=\"496\" width=\"272\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">身体与世界</text>\n  <shape id=\"rule-4\" type=\"line\" x=\"64\" y=\"534\" width=\"1152\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <text id=\"stage-4\" x=\"64\" y=\"550\" width=\"300\" height=\"48\" font=\"cjk-headline\" color=\"accent-on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>布朗肖</strong></text>\n  <text id=\"channels-4\" x=\"64\" y=\"602\" width=\"300\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">语言与外部</text>\n  <text id=\"desc-4\" x=\"384\" y=\"550\" width=\"520\" height=\"65\" font=\"cjk-caption\" size=\"19\" color=\"on-dark\" line-height=\"1.4\">撤离显现的锚点：不再有此在、世界与澄明，只剩下无人称的“有”。</text>\n  <text id=\"kpi-4\" x=\"944\" y=\"550\" width=\"272\" height=\"48\" font=\"cjk-headline\" color=\"accent-on-dark\" line-height=\"1\" wrap=\"false\" autofit=\"shrink\"><strong>撤离锚点</strong></text>\n  <text id=\"kpi-label-4\" x=\"944\" y=\"602\" width=\"272\" height=\"26\" font=\"cjk-caption\" color=\"muted-on-dark\" wrap=\"false\">无人称的“有”</text>\n  <shape id=\"rule-5\" type=\"line\" x=\"64\" y=\"640\" width=\"1152\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <shape id=\"page-square\" type=\"rect\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" fill=\"accent\"/>\n  <text id=\"page-num\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" font=\"page-num\" color=\"on-dark\" align=\"center\" anchor=\"middle\" wrap=\"false\">04</text>\n</slide>"
+    },
+    {
+      "path": "language.xml",
+      "mimeType": "text/xml",
+      "title": "language.xml",
+      "content": "<slide id=\"language\">\n  <background color=\"bg\"/>\n  <shape id=\"findings-panel\" type=\"rect\" x=\"720\" y=\"56\" width=\"560\" height=\"664\" fill=\"bg-grey\"/>\n  <text id=\"nav-brand\" x=\"64\" y=\"18\" width=\"300\" height=\"20\" font=\"cjk-caption\" size=\"15\" color=\"ink\" wrap=\"false\"><strong>现象与还原的极限</strong></text>\n  <text id=\"nav-chapters\" x=\"340\" y=\"18\" width=\"600\" height=\"20\" font=\"nav\" color=\"muted\" align=\"center\" wrap=\"false\">问题　　谱系　<strong color=\"accent\">语言</strong>　　神圣　　伦理</text>\n  <text id=\"nav-meta\" x=\"996\" y=\"18\" width=\"220\" height=\"20\" font=\"cjk-caption\" size=\"14\" color=\"muted\" align=\"right\" wrap=\"false\">余浩洋　2026.12.16</text>\n  <text id=\"page-title\" x=\"64\" y=\"96\" width=\"600\" height=\"96\" font=\"cjk-title\" color=\"ink\" line-height=\"1.2\" autofit=\"shrink\">文学的两个斜坡</text>\n  <text id=\"research-body\" x=\"64\" y=\"216\" width=\"600\" height=\"277.2\" font=\"cjk-body\" color=\"ink\" line-height=\"1.5\" autofit=\"shrink\">\n    <p space-after=\"12\">说出“这个女人”，她就立刻为我所用。词给予我存在，但它给我的是被剥夺存在的存在：语言以否定的方式消解物的直接性。</p>\n    <p>文学因此有两个斜坡：一侧朝向世界，语言在那里命名、交流、构造意义；另一侧朝向语言自身的存在，词语在那里不再是工具，而是物。</p>\n  </text>\n  <text id=\"findings-heading\" x=\"768\" y=\"96\" width=\"448\" height=\"36.96\" font=\"cjk-subtitle\" color=\"ink\" wrap=\"false\"><strong>语言的五个命题</strong></text>\n  <shape id=\"findings-rule\" type=\"line\" x=\"768\" y=\"150\" width=\"448\" height=\"0\" stroke=\"ink\" stroke-width=\"2\"/>\n  <shape id=\"findings-divider\" type=\"line\" x=\"836\" y=\"168\" width=\"0\" height=\"472\" stroke=\"ink\" stroke-width=\"1\"/>\n  <table id=\"findings\" x=\"768\" y=\"168\" width=\"448\" height=\"472\" columns=\"92,356\" font=\"cjk-caption\" color=\"ink\" align=\"left\" line-height=\"1.4\">\n    <tr><td color=\"accent\"><p font=\"subtitle\">01</p></td><td color=\"ink\"><p font=\"cjk-small\">语言是否定，也是谋杀</p></td></tr>\n    <tr><td color=\"accent\"><p font=\"subtitle\">02</p></td><td color=\"ink\"><p font=\"cjk-small\">命名以物的死亡为代价</p></td></tr>\n    <tr><td color=\"accent\"><p font=\"subtitle\">03</p></td><td color=\"ink\"><p font=\"cjk-small\">词给予的是缺席中的存在</p></td></tr>\n    <tr><td color=\"accent\"><p font=\"subtitle\">04</p></td><td color=\"ink\"><p font=\"cjk-small\">两个斜坡同属一个运动</p></td></tr>\n    <tr><td color=\"accent\"><p font=\"subtitle\">05</p></td><td color=\"ink\"><p font=\"cjk-small\">唤回的永远是缺席</p></td></tr>\n  </table>\n  <text id=\"footer-source\" x=\"64\" y=\"668\" width=\"640\" height=\"24\" font=\"cjk-caption\" size=\"14\" color=\"muted\">依据：《文学与死亡的权利》（1947—1948）</text>\n  <shape id=\"page-square\" type=\"rect\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" fill=\"accent\"/>\n  <text id=\"page-num\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" font=\"page-num\" color=\"on-dark\" align=\"center\" anchor=\"middle\" wrap=\"false\">05</text>\n</slide>"
+    },
+    {
+      "path": "work.xml",
+      "mimeType": "text/xml",
+      "title": "work.xml",
+      "content": "<slide id=\"work\">\n  <background color=\"bg-grey\"/>\n  <image id=\"persona-photo\" x=\"749\" y=\"56\" width=\"531\" height=\"664\" src=\"/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/persona-night-window-584dfbad8879.jpg\" fit=\"cover\"/>\n  <text id=\"nav-brand\" x=\"64\" y=\"18\" width=\"300\" height=\"20\" font=\"cjk-caption\" size=\"15\" color=\"ink\" wrap=\"false\"><strong>现象与还原的极限</strong></text>\n  <text id=\"nav-chapters\" x=\"340\" y=\"18\" width=\"600\" height=\"20\" font=\"nav\" color=\"muted\" align=\"center\" wrap=\"false\">问题　　谱系　<strong color=\"accent\">语言</strong>　　神圣　　伦理</text>\n  <text id=\"nav-meta\" x=\"996\" y=\"18\" width=\"220\" height=\"20\" font=\"cjk-caption\" size=\"14\" color=\"muted\" align=\"right\" wrap=\"false\">余浩洋　2026.12.16</text>\n  <text id=\"page-title\" x=\"64\" y=\"96\" width=\"620\" height=\"96\" font=\"cjk-title\" color=\"ink\" line-height=\"1.2\" autofit=\"shrink\">作品、夜与死亡的不可能</text>\n  <text id=\"persona-traits\" x=\"64\" y=\"216\" width=\"620\" height=\"248\" font=\"cjk-body\" color=\"ink\" line-height=\"1.5\" autofit=\"shrink\">\n    <ul>\n      <li space-after=\"10\">作品既不是完成的，也不是未完成的：它是。</li>\n      <li space-after=\"10\">作者在作品完成时被排除在外，这是本质孤独。</li>\n      <li space-after=\"10\">另一种夜不是白昼的缺席，它就是夜本身：一切都还在，却什么也不能被把握。</li>\n      <li>作品把世界悬置起来，使它不再是可以被使用、被认识的世界。</li>\n    </ul>\n  </text>\n  <shape id=\"persona-rule\" type=\"line\" x=\"64\" y=\"480\" width=\"620\" height=\"0\" stroke=\"line\" stroke-width=\"1\"/>\n  <text id=\"persona-num-1\" x=\"64\" y=\"496\" width=\"296\" height=\"88\" font=\"cjk-num\" color=\"ink\" line-height=\"1\" wrap=\"false\"><strong>不能死</strong></text>\n  <text id=\"persona-cap-1\" x=\"64\" y=\"592\" width=\"296\" height=\"52\" font=\"cjk-caption\" color=\"muted\" line-height=\"1.4\">死亡是可能性的不可能性：能力的撤除，永远没有完成</text>\n  <text id=\"persona-num-2\" x=\"384\" y=\"496\" width=\"280\" height=\"88\" font=\"cjk-num\" color=\"accent\" line-height=\"1\" wrap=\"false\"><strong>不能看</strong></text>\n  <text id=\"persona-cap-2\" x=\"384\" y=\"592\" width=\"300\" height=\"52\" font=\"cjk-caption\" color=\"muted\" line-height=\"1.4\">看见的条件是不看；一回头，作品就失去了</text>\n  <text id=\"footer-source\" x=\"64\" y=\"668\" width=\"640\" height=\"24\" font=\"cjk-caption\" size=\"14\" color=\"muted\">依据：《文学空间》（1955）</text>\n  <shape id=\"page-square\" type=\"rect\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" fill=\"accent\"/>\n  <text id=\"page-num\" x=\"1216\" y=\"656\" width=\"64\" height=\"64\" font=\"page-num\" color=\"on-dark\" align=\"center\" anchor=\"middle\" wrap=\"false\">06</text>\n</slide>"
+    }
+  ],
+  "scaffolds": [],
+  "viewState": {
+    "mode": "preview",
+    "zoom": 1,
+    "slide_ids": [
+      "cover",
+      "question",
+      "route",
+      "genealogy",
+      "language",
+      "work",
+      "outside",
+      "sacred",
+      "ethics",
+      "conclusion",
+      "closing"
+    ],
+    "outline": [
+      {
+        "id": "cover",
+        "title": "现象与还原的极限",
+        "summary": "论文标题：现象与还原的极限；副标题：论布朗肖的文学现象学；元信息：南京大学哲学学院，余浩洋，指导教师王恒教授，2026年12月16日。[标题、副标题、作者与指导教师及答辩日期]",
+        "slide_template_key": "cover",
+        "state": "edited"
+      },
+      {
+        "id": "question",
+        "title": "研究问题：还原的尽头，谁在言说？",
+        "summary": "核心问题是当执行还原的“我”失去能力，还原所遇到的究竟是什么。用“我能”到“我不能”概括现象学能力结构的转折；文学经验让还原不仅悬搁对象，也触及主体与语言本身。[1个概念性大字，不作统计数据；2段解释，1行问题]",
+        "slide_template_key": "keynum",
+        "state": "edited"
+      },
+      {
+        "id": "route",
+        "title": "研究方法与四章结构",
+        "summary": "以文本细读为主，辅以概念谱系与比较；核心文本为《文学与死亡的权利》《文学空间》《无尽的对话》《灾异的书写》。第一章现象学前史；第二章文学作为还原的极限；第三章神圣经验的历史源泉；第四章布朗肖与列维纳斯的分歧。[4个章节条目，各附一句解释；方法与核心文本说明]",
+        "slide_template_key": "agenda",
+        "state": "edited"
+      },
+      {
+        "id": "genealogy",
+        "title": "从“我能”到“我不能”",
+        "summary": "现象学谱系中胡塞尔保留意向性构成能力，海德格尔保留此在的能在与敞开，萨特将词的物性限定于诗，梅洛-庞蒂将还原剩余收回身体。布朗肖撤离显现的锚点。[4行概念比较框架：思想家、突破、被保留者；底部1句转折]",
+        "slide_template_key": "strategy",
+        "state": "edited"
+      },
+      {
+        "id": "language",
+        "title": "文学的两个斜坡：否定与追寻",
+        "summary": "说出“这个女人”时，语言剥离她有血有肉的现实，使她在缺席中存在。文学一侧朝向世界，以命名构造意义；另一侧朝向语言自身，追寻被语言所否定的事物。拉撒路说明命名不能带回事物本身。[左侧2段原文式叙述；右侧3个要点，各有标题与短解释]",
+        "slide_template_key": "research",
+        "state": "edited"
+      },
+      {
+        "id": "work",
+        "title": "作品、夜与死亡：能力的撤除",
+        "summary": "作品完成时作者被排除在外，这是本质孤独；俄耳甫斯看见的条件是不看，回头就失去作品；另一种夜不是白昼的缺席，而是一切仍在却不能被把握。死亡由“不可能性的可能性”转向“可能性的不可能性”。[3项文学经验，各有短解释；底部2个死亡命题对照；右侧1张文学暗夜概念配图]",
+        "slide_template_key": "persona",
+        "state": "edited"
+      },
+      {
+        "id": "outside",
+        "title": "还原之后：外部、中性与 il y a",
+        "summary": "外部、中性、夜、il y a 标记无人称、匿名、不可被对象化的剩余。文学现象学不是把文学当作对象或用现象学解释作品，而是文学经验自身的还原性及其在语言中遇到的界限。[左侧定义与方法边界2段；右侧4个概念短定义]",
+        "slide_template_key": "research",
+        "state": "edit_pending"
+      },
+      {
+        "id": "sacred",
+        "title": "神圣的严格性被保留，位格被撤走",
+        "summary": "导论以旧约的观看与造像禁令、奥托的令人战栗者、哈特的“无神圣的神圣”追溯外部经验。神圣在布朗肖那里不是启示信仰的对象，而是非位格、不可通达的禁令性临在。[左侧2段阐释；右侧3个谱系环节，各附短解释]",
+        "slide_template_key": "research",
+        "state": "edit_pending"
+      },
+      {
+        "id": "ethics",
+        "title": "同一个 il y a，两条不同道路",
+        "summary": "列维纳斯把 il y a 看作须经实显与他人越过的起点，布朗肖使文学停留其中。分歧是将外部归属于他人，还是将他人归属于外部。中性并非取消伦理，而是揭示伦理得以可能的条件；不对二者作最终裁决。[4行对照：il y a 的位置、超越方向、他人的地位、核心风险；底部论文立场]",
+        "slide_template_key": "strategy",
+        "state": "edit_pending"
+      },
+      {
+        "id": "conclusion",
+        "title": "主要结论：极限属于语言的存在方式",
+        "summary": "本文认为布朗肖把还原推进到执行者与语言自身，文学见证还原不可完成的结构。其写作既未否定哲学，也未成为神学，而是使两者在语言极限处交汇；外部揭示伦理可能性而非取消伦理。[左侧结论2段；右侧3项研究推进，各有标题与解释]",
+        "slide_template_key": "research",
+        "state": "edit_pending"
+      },
+      {
+        "id": "closing",
+        "title": "文学，是对极限的命名与见证",
+        "summary": "收束原文命题：执行还原的语言，永远不能被彻底还原；文学，就是对其的命名与见证。结尾：谢谢各位老师，敬请批评指正；南京大学哲学学院，余浩洋。[2行结语，1句论文核心命题，致谢与作者信息；不设虚构联系方式或日程]",
+        "slide_template_key": "closing",
+        "state": "edit_pending"
+      }
+    ],
+    "generate_mode": "pptx",
+    "isPptxSlides": true,
+    "deck_topic": "research_academic",
+    "template": {
+      "id": "burgundy-spread",
+      "name": "Burgundy spread",
+      "generate_mode": "pptx"
+    },
+    "assets": {
+      "/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/cover-night-field-03380d85445a.jpg": {
+        "key": "slide-assets/sub_78fgThUqVeZzjamZSgL1N8tlqW9F8_KZ-U71KS_T6kFBHgrZla28xwrTmaab93atko-g1wmQ-5AD/deck-mxosa306-87acdf35/03380d85445a5a132ee4aed584574f77f4897f76ebd9330427f09d69311dbc38.jpg",
+        "sha256": "03380d85445a5a132ee4aed584574f77f4897f76ebd9330427f09d69311dbc38"
+      },
+      "/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/agenda-manuscript-bce3ca3519e3.jpg": {
+        "key": "slide-assets/sub_78fgThUqVeZzjamZSgL1N8tlqW9F8_KZ-U71KS_T6kFBHgrZla28xwrTmaab93atko-g1wmQ-5AD/deck-mxosa306-87acdf35/bce3ca3519e307dbf273bfc392ab30de05cb0e00e09590526a060dbcc70b625a.jpg",
+        "sha256": "bce3ca3519e307dbf273bfc392ab30de05cb0e00e09590526a060dbcc70b625a"
+      },
+      "/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/persona-night-window-584dfbad8879.jpg": {
+        "key": "slide-assets/sub_78fgThUqVeZzjamZSgL1N8tlqW9F8_KZ-U71KS_T6kFBHgrZla28xwrTmaab93atko-g1wmQ-5AD/deck-mxosa306-87acdf35/584dfbad88794f9875020fb771976dcf678caecb43a82d1415550ffb30ce3adf.jpg",
+        "sha256": "584dfbad88794f9875020fb771976dcf678caecb43a82d1415550ffb30ce3adf"
+      }
+    }
+  },
+  "createdAt": "2026-12-15T14:15:15.127Z",
+  "updatedAt": "2026-12-15T14:24:08.206Z"
+}

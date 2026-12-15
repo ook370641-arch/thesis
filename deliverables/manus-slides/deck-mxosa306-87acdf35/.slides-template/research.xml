@@ -1,0 +1,26 @@
+<slide id="research">
+  <background color="bg"/>
+  <shape id="findings-panel" type="rect" x="720" y="56" width="560" height="664" fill="bg-grey"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false"><strong color="accent">Insight</strong>&#8195;&#8195;Audience&#8195;&#8195;Channels&#8195;&#8195;Timeline&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="title" color="ink" line-height="1.1" autofit="shrink">Members plan late and stay close</text>
+  <text id="research-body" x="64" y="216" width="600" height="277.2" font="body" color="ink" line-height="1.3" autofit="shrink">
+    <p space-after="12">We polled 1,200 Fernway members in six cities in March 2026 and ran 24 interviews. They now go out on work nights, not just weekends. They leave by six, stay close to work and get home in two hours.</p>
+    <p>Members plan late, trust friends over ads and want kit that works from desk to trail. We must reach them in this short window, close to the office, with new ideas they can act on the same day, not next week.</p>
+  </text>
+  <text id="findings-heading" x="768" y="96" width="448" height="36.96" font="subtitle" color="ink" wrap="false">Six things we heard</text>
+  <shape id="findings-rule" type="line" x="768" y="150" width="448" height="0" stroke="ink" stroke-width="2"/>
+  <shape id="findings-divider" type="line" x="836" y="168" width="0" height="472" stroke="ink" stroke-width="1"/>
+  <table id="findings" x="768" y="168" width="448" height="472" columns="92,356" font="small" color="ink" align="left" line-height="1.3">
+    <tr><td color="accent"><p font="subtitle">01</p></td><td color="ink"><p font="small">62% head out at least twice a month after work</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">02</p></td><td color="ink"><p font="small">74% of evening trips last under two hours</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">03</p></td><td color="ink"><p font="small">68% choose where to go on the same day</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">04</p></td><td color="ink"><p font="small">Friends’ posts beat paid ads three to one as the trigger</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">05</p></td><td color="ink"><p font="small">Half bike or walk straight from the office</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">06</p></td><td color="ink"><p font="small">57% say the biggest barrier is having no time to change</p></td></tr>
+  </table>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="caption" color="muted">Source: Fernway member survey and interviews, March 2026 (sample data)</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">05</text>
+</slide>

@@ -1,0 +1,17 @@
+<slide id="cover">
+  <background type="image" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/generated/cover-night-field-03380d85445a.jpg" fit="cover">
+    <overlay direction="0">
+      <stop offset="0%" color="cover-field"/>
+      <stop offset="44%" color="cover-field"/>
+      <stop offset="62%" color="#57172100"/>
+    </overlay>
+  </background>
+  <text id="cover-label-left" x="64" y="36" width="620" height="20" font="cjk-caption" size="15" color="cover-ink" wrap="false"><strong>南京大学　哲学学院　外国哲学</strong></text>
+  <shape id="cover-label-plate" type="rect" x="1136" y="28" width="92" height="36" fill="#531F27EB"/>
+  <text id="cover-label-right" x="1136" y="28" width="92" height="36" font="cover-label" color="cover-ink" align="center" anchor="middle" wrap="false"><strong>2026.12.16</strong></text>
+  <text id="cover-title" x="64" y="188.72" width="1152" height="423.28" font="cjk-cover" size="128" color="cover-ink" line-height="1.15" anchor="bottom" autofit="shrink">
+    <p><strong>现象与还原的极限</strong></p>
+    <p size="44">——论布朗肖的文学现象学</p>
+  </text>
+  <text id="cover-note" x="64" y="640" width="640" height="46" font="cjk-caption" color="cover-muted" line-height="1.4">答辩人：余浩洋　　指导教师：王恒　教授</text>
+</slide>

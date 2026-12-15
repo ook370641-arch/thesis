@@ -1,0 +1,25 @@
+<slide id="chart">
+  <background color="bg"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">Insight&#8195;&#8195;Audience&#8195;&#8195;<strong color="accent">Channels</strong>&#8195;&#8195;Timeline&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="title" color="ink" line-height="1.1" autofit="shrink">Instagram leads at <span color="accent">368</span></text>
+  <text id="kpi-num" x="64" y="224" width="300" height="88" font="num" color="ink" line-height="1" wrap="false">4.7×</text>
+  <text id="kpi-cap" x="380" y="230" width="284" height="80" font="small" color="muted" line-height="1.3">the return of out-of-home ads, our weakest channel</text>
+  <shape id="kpi-rule" type="line" x="64" y="336" width="600" height="0" stroke="line" stroke-width="1"/>
+  <text id="kpi-compare" x="64" y="356" width="600" height="40" font="subtitle" color="accent" wrap="false">+18% <span font="small" color="muted">vs. 2025, up from 312 per $10K</span></text>
+  <text id="chart-insight" x="64" y="428" width="600" height="212" font="body" color="ink" line-height="1.3" autofit="shrink">
+    <ul>
+      <li space-after="12">Pop-ups grew fastest (+37%) but still return only 39% of Instagram’s yield</li>
+      <li>Keep out-of-home for reach and judge it on awareness, not on sign-ups</li>
+    </ul>
+  </text>
+  <text id="chart-label" x="720" y="96" width="496" height="56" font="small" color="ink" line-height="1.3"><p><strong>New customers per $10K spend</strong></p><p><strong color="chart-1">2026</strong> <span color="muted">vs.</span> <strong color="chart-2">2025</strong></p></text>
+  <chart id="channel-chart" type="bar" x="720" y="168" width="496" height="472" font="chart" text-size="18" text-color="ink" categories="OOH and transit,Pop-ups,Retail media,TikTok,Instagram" color="chart-2,chart-1" legend="none" data-labels="true" gridlines="none" y-axis="false" gap-width="120">
+    <series name="2025" values="72,104,188,236,312" label-expr="{value:.0f}"/>
+    <series name="2026" values="78,142,196,270,368" label-expr="{value:.0f}"/>
+  </chart>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="caption" color="muted">Source: Fernway campaign tracking, Jan–Mar 2026 vs. 2025 (sample data)</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">09</text>
+</slide>

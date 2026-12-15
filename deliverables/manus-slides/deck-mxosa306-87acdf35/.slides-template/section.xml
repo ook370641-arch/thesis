@@ -1,0 +1,15 @@
+<slide id="section">
+  <background type="image" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/section-riverside-wine-025ba119bb7c.webp" fit="cover"/>
+  <shape id="nav-strip" type="rect" x="0" y="0" width="1280" height="56" fill="#FFFFFFF2"/>
+  <text id="nav-brand" x="64" y="18" width="220" height="20" font="brand" color="ink" wrap="false">FERNWAY</text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false"><strong color="accent">Insight</strong>&#8195;&#8195;Audience&#8195;&#8195;Channels&#8195;&#8195;Timeline&#8195;&#8195;Budget</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="nav" color="muted" align="right" wrap="false">Summer 2026 Plan</text>
+  <text id="section-title" x="64" y="112" width="820" height="328" font="display" color="ink" line-height="0.95" autofit="shrink">
+    <p color="accent">01</p>
+    <p>INSIGHT</p>
+  </text>
+  <shape id="section-panel" type="rect" x="0" y="576" width="720" height="144" fill="cover-field"/>
+  <text id="section-desc" x="64" y="600" width="592" height="96" font="body" color="cover-ink" line-height="1.3" anchor="middle" autofit="shrink">Why weekday evenings have become the time our members get outside</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">03</text>
+</slide>

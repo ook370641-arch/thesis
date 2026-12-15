@@ -1,0 +1,24 @@
+<slide id="closing">
+  <background type="image" src="/Users/yuhaoyang/Desktop/thesis/deliverables/manus-slides/deck-mxosa306-87acdf35/assets/closing-v23-wine-b-shift.jpg" fit="cover">
+    <overlay direction="0">
+      <stop offset="0%" color="cover-field"/>
+      <stop offset="42%" color="cover-field"/>
+      <stop offset="58%" color="#57172100"/>
+    </overlay>
+  </background>
+  <text id="closing-label" x="64" y="36" width="400" height="20" font="cover-label" color="cover-ink" wrap="false"><strong>FERNWAY CAMPAIGN PLAN</strong></text>
+  <text id="closing-title" x="64" y="96" width="720" height="272" font="closing" color="cover-ink" line-height="0.88" autofit="shrink">
+    <p>SEE YOU</p>
+    <p>OUTSIDE.</p>
+  </text>
+  <text id="closing-heading" x="64" y="404" width="520" height="36" font="subtitle" color="cover-ink" wrap="false">Next steps</text>
+  <text id="closing-steps" x="64" y="452" width="600" height="128" font="body" color="cover-ink" line-height="1.4" autofit="shrink">
+    <p space-after="8"><strong color="accent-on-dark">Apr 24</strong>  Sign off budget and creator shortlist</p>
+    <p space-after="8"><strong color="accent-on-dark">May 06</strong>  Launch week 1 across three cities</p>
+    <p><strong color="accent-on-dark">Jun 10</strong>  Mid-flight review and budget shift</p>
+  </text>
+  <text id="closing-contact" x="64" y="620" width="600" height="60" font="small" color="cover-muted" line-height="1.4">
+    <p>Clara Wen, Brand Marketing Lead</p>
+    <p>clara.wen@example.com  ·  +1 415 555 0142</p>
+  </text>
+</slide>

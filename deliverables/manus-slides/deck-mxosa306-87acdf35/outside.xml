@@ -1,0 +1,25 @@
+<slide id="outside">
+  <background color="bg"/>
+  <shape id="findings-panel" type="rect" x="720" y="56" width="560" height="664" fill="bg-grey"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="ink" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">问题　　谱系　　语言　<strong color="accent">神圣</strong>　　伦理</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="cjk-title" color="ink" line-height="1.2" autofit="shrink">还原之后：外部与中性</text>
+  <text id="research-body" x="64" y="216" width="600" height="277.2" font="cjk-body" color="ink" line-height="1.5" autofit="shrink">
+    <p space-after="12">外部不是世界之外的另一个世界，也不是存在者总体之外的一个区域。它更像是一个“之间”：存在者在那里显现，却同时失去根据。</p>
+    <p space-after="12">外部不能被对象化，因为任何对象化都已经把它变成了一个内在的对象；它只能在语言失败的地方被指示。</p>
+    <p>文学现象学由此获得确切含义：它不是用现象学解释文学，而是文学经验自身的还原性，以及这一还原在语言中遭遇的界限。</p>
+  </text>
+  <text id="findings-heading" x="768" y="96" width="448" height="36.96" font="cjk-subtitle" color="ink" wrap="false"><strong>四个名称，同一个运动</strong></text>
+  <shape id="findings-rule" type="line" x="768" y="150" width="448" height="0" stroke="ink" stroke-width="2"/>
+  <shape id="findings-divider" type="line" x="836" y="168" width="0" height="472" stroke="ink" stroke-width="1"/>
+  <table id="findings" x="768" y="168" width="448" height="472" columns="92,356" font="cjk-caption" color="ink" align="left" line-height="1.4">
+    <tr><td color="accent"><p font="subtitle">01</p></td><td color="ink"><p font="cjk-small">外部：存在者显现而失去根据的“之间”</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">02</p></td><td color="ink"><p font="cjk-small">中性：悬置对立本身，不肯定也不否定</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">03</p></td><td color="ink"><p font="cjk-small">夜：不是白昼的缺席，而是夜本身</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">04</p></td><td color="ink"><p font="cjk-small">il y a：无人称、无主体、无对象的“有”</p></td></tr>
+  </table>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="cjk-caption" size="14" color="muted">依据：论文摘要；《文学空间》“外部与中性”</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">07</text>
+</slide>

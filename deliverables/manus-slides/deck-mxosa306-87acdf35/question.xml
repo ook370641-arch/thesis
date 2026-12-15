@@ -1,0 +1,14 @@
+<slide id="question">
+  <background color="bg-dark"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="on-dark" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted-on-dark" align="center" wrap="false"><strong color="accent-on-dark">问题</strong>　谱系　　语言　　神圣　　伦理</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted-on-dark" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="760" height="96" font="cjk-title" color="on-dark" line-height="1.15" autofit="shrink">还原的尽头，还剩什么？</text>
+  <text id="kn-num" x="64" y="200" width="1152" height="296" font="cjk-body" size="240" color="on-dark" line-height="1" wrap="false"><strong>我不能</strong></text>
+  <shape id="kn-rule" type="line" x="64" y="512" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="kn-cap" x="64" y="536" width="600" height="104" font="cjk-body" color="on-dark" line-height="1.45">现象学的“我”总是一个能够的“我”。布朗肖的写作把还原推到执行者身上：还原所悬搁的不只是对象，还有执行悬搁的主体。</text>
+  <text id="kn-detail" x="720" y="536" width="496" height="104" font="cjk-small" color="muted-on-dark" line-height="1.5">问题于是不再是<strong color="accent-on-dark">“现象学是否失败”</strong>，而是：当执行还原的“我”失去能力，还原所遇到的究竟是什么。</text>
+  <text id="footer-source" x="64" y="668" width="760" height="24" font="cjk-caption" size="14" color="muted-on-dark">依据：论文摘要、导论“两份证言”与“还原及其剩余”</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">02</text>
+</slide>
