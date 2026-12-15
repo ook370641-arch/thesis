@@ -1,0 +1,26 @@
+<slide id="sacred">
+  <background color="bg"/>
+  <shape id="findings-panel" type="rect" x="720" y="56" width="560" height="664" fill="bg-grey"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="ink" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">问题　　谱系　　语言　<strong color="accent">神圣</strong>　　伦理</text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="cjk-title" color="ink" line-height="1.2" autofit="shrink">神圣：严格性保留，位格撤走</text>
+  <text id="research-body" x="64" y="216" width="600" height="277.2" font="cjk-body" color="ink" line-height="1.5" autofit="shrink">
+    <p space-after="12">外部之所以是外部，因为它是被禁止观看者的位置。上帝的绝对超越性表现为对观看的禁令：凡人无法承受神圣的重量，观看导致灭亡。</p>
+    <p space-after="12">奥托把这一经验描述为“令人战栗的神秘”：没有位格，没有启示，只有压迫性的临在。</p>
+    <p>哈特由此把布朗肖的神圣命名为“无神圣的神圣”：神圣失去了位格，却没有失去它的严格性。</p>
+  </text>
+  <text id="findings-heading" x="768" y="96" width="448" height="36.96" font="cjk-subtitle" color="ink" wrap="false"><strong>一段可追溯的历史</strong></text>
+  <shape id="findings-rule" type="line" x="768" y="150" width="448" height="0" stroke="ink" stroke-width="2"/>
+  <shape id="findings-divider" type="line" x="836" y="168" width="0" height="472" stroke="ink" stroke-width="1"/>
+  <table id="findings" x="768" y="168" width="448" height="472" columns="92,356" font="cjk-caption" color="ink" align="left" line-height="1.4">
+    <tr><td color="accent"><p font="subtitle">01</p></td><td color="ink"><p font="cjk-small">观看的禁令：摩西蒙上脸，惧怕看上帝</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">02</p></td><td color="ink"><p font="cjk-small">不可造像：把不可把握者固定为可占有的对象</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">03</p></td><td color="ink"><p font="cjk-small">令人战栗者：受造感与着迷在同一经验中交织</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">04</p></td><td color="ink"><p font="cjk-small">否定神学：否定仍是言说，只能标出界限</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">05</p></td><td color="ink"><p font="cjk-small">无神圣的神圣：严格性被保留，位格被撤走</p></td></tr>
+  </table>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="cjk-caption" size="14" color="muted">依据：论文摘要；导论“神圣经验：一段可追溯的历史”</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">08</text>
+</slide>

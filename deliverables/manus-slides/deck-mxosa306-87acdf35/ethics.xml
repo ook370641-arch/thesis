@@ -1,0 +1,35 @@
+<slide id="ethics">
+  <background color="bg-dark"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="on-dark" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted-on-dark" align="center" wrap="false">问题　　谱系　　语言　　神圣　<strong color="accent-on-dark">伦理</strong></text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted-on-dark" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="640" height="96" font="cjk-title" color="on-dark" line-height="1.15" autofit="shrink">从 il y a 到中性与他人</text>
+  <text id="strategy-intro" x="720" y="96" width="496" height="96" font="cjk-small" color="muted-on-dark" line-height="1.45">二人共享一个起点，却在“外部属于谁”上分道扬镳。</text>
+  <shape id="rule-1" type="line" x="64" y="216" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-1" x="64" y="232" width="300" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>共同的起点</strong></text>
+  <text id="channels-1" x="64" y="284" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">无人称、无对象的“有”</text>
+  <text id="desc-1" x="384" y="232" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">失眠是它的日常形态：一切对象消失后，留下的不是虚无，而是“有”。</text>
+  <text id="kpi-1" x="944" y="232" width="272" height="48" font="headline" color="on-dark" line-height="1" wrap="false" autofit="shrink">il y a</text>
+  <text id="kpi-label-1" x="944" y="284" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">二人共同的起点</text>
+  <shape id="rule-2" type="line" x="64" y="322" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-2" x="64" y="338" width="300" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>它的位置</strong></text>
+  <text id="channels-2" x="64" y="390" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">起点，还是终点</text>
+  <text id="desc-2" x="384" y="338" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">列维纳斯把它看作必须越过的起点；布朗肖让文学停留其中。</text>
+  <text id="kpi-2" x="944" y="338" width="272" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>起点／终点</strong></text>
+  <text id="kpi-label-2" x="944" y="390" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">列维纳斯／布朗肖</text>
+  <shape id="rule-3" type="line" x="64" y="428" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-3" x="64" y="444" width="300" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>超越的方向</strong></text>
+  <text id="channels-3" x="64" y="496" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">他人，还是外部</text>
+  <text id="desc-3" x="384" y="444" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">一个朝向神圣，一个朝向他人：外部归属于他人，还是他人归属于外部。</text>
+  <text id="kpi-3" x="944" y="444" width="272" height="48" font="cjk-headline" color="on-dark" line-height="1" wrap="false" autofit="shrink"><strong>两歧</strong></text>
+  <text id="kpi-label-3" x="944" y="496" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">外部的两个方向</text>
+  <shape id="rule-4" type="line" x="64" y="534" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <text id="stage-4" x="64" y="550" width="300" height="48" font="cjk-headline" color="accent-on-dark" line-height="1" wrap="false" autofit="shrink"><strong>伦理的位置</strong></text>
+  <text id="channels-4" x="64" y="602" width="300" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">中性并不取消伦理</text>
+  <text id="desc-4" x="384" y="550" width="520" height="65" font="cjk-caption" size="19" color="on-dark" line-height="1.4">它揭示的是伦理得以可能的条件：他人的善之下，还有一个更深的“有”。</text>
+  <text id="kpi-4" x="944" y="550" width="272" height="48" font="cjk-headline" color="accent-on-dark" line-height="1" wrap="false" autofit="shrink"><strong>条件</strong></text>
+  <text id="kpi-label-4" x="944" y="602" width="272" height="26" font="cjk-caption" color="muted-on-dark" wrap="false">而非取消</text>
+  <shape id="rule-5" type="line" x="64" y="640" width="1152" height="0" stroke="line" stroke-width="1"/>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">09</text>
+</slide>

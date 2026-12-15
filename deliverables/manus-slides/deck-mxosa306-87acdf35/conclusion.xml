@@ -1,0 +1,26 @@
+<slide id="conclusion">
+  <background color="bg"/>
+  <shape id="findings-panel" type="rect" x="720" y="56" width="560" height="664" fill="bg-grey"/>
+  <text id="nav-brand" x="64" y="18" width="300" height="20" font="cjk-caption" size="15" color="ink" wrap="false"><strong>现象与还原的极限</strong></text>
+  <text id="nav-chapters" x="340" y="18" width="600" height="20" font="nav" color="muted" align="center" wrap="false">问题　　谱系　　语言　　神圣　　<strong color="accent">伦理</strong></text>
+  <text id="nav-meta" x="996" y="18" width="220" height="20" font="cjk-caption" size="14" color="muted" align="right" wrap="false">余浩洋　2026.12.16</text>
+  <text id="page-title" x="64" y="96" width="600" height="96" font="cjk-title" color="ink" line-height="1.2" autofit="shrink">极限属于语言的存在方式</text>
+  <text id="research-body" x="64" y="216" width="600" height="277.2" font="cjk-body" color="ink" line-height="1.5" autofit="shrink">
+    <p space-after="12">布朗肖把还原推到了极致：所悬搁的不只是日常对象与观念对象，还包括执行悬搁的主体与承载还原的日常语言。</p>
+    <p space-after="12">所剩下的，是一个无人称、匿名、不可被对象化的“有”；文学由此成为还原的极限经验。</p>
+    <p>彻底还原的不可能性并非现象学的缺陷，而内在于语言的存在方式：执行着还原的语言，永远不能被彻底还原。</p>
+  </text>
+  <text id="findings-heading" x="768" y="96" width="448" height="36.96" font="cjk-subtitle" color="ink" wrap="false"><strong>三点推进</strong></text>
+  <shape id="findings-rule" type="line" x="768" y="150" width="448" height="0" stroke="ink" stroke-width="2"/>
+  <shape id="findings-divider" type="line" x="836" y="168" width="0" height="472" stroke="ink" stroke-width="1"/>
+  <table id="findings" x="768" y="168" width="448" height="472" columns="92,356" font="cjk-caption" color="ink" align="left" line-height="1.4">
+    <tr><td color="accent"><p font="subtitle">01</p></td><td color="ink"><p font="cjk-small">主体：还原的执行者也被悬搁</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">02</p></td><td color="ink"><p font="cjk-small">语言：执行还原的语言不能被还原</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">03</p></td><td color="ink"><p font="cjk-small">文学：以否定消解物，又追寻被否定之物</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">04</p></td><td color="ink"><p font="cjk-small">位置：既未否定哲学，也未成为神学</p></td></tr>
+    <tr><td color="accent"><p font="subtitle">05</p></td><td color="ink"><p font="cjk-small">伦理：中性揭示伦理得以可能的条件</p></td></tr>
+  </table>
+  <text id="footer-source" x="64" y="668" width="640" height="24" font="cjk-caption" size="14" color="muted">依据：论文摘要、结论</text>
+  <shape id="page-square" type="rect" x="1216" y="656" width="64" height="64" fill="accent"/>
+  <text id="page-num" x="1216" y="656" width="64" height="64" font="page-num" color="on-dark" align="center" anchor="middle" wrap="false">10</text>
+</slide>
